@@ -1,0 +1,74 @@
+{
+  "parameters": {
+    "org_id": "org_53lc58dr",
+    "as_of": "2025-08-31",
+    "top_n": "5",
+    "tickets_from": "2025-08-02",
+    "ticket_org_id": "org_w3zp08j3",
+    "month": "2025-08"
+  },
+  "queries": [
+    {
+      "id": "Q1",
+      "name": "daily_cost_requests_by_org_service",
+      "rows": 34,
+      "latency_ms": 1.1
+    },
+    {
+      "id": "Q2",
+      "name": "top_services_by_cost_14d",
+      "rows": 5,
+      "latency_ms": 0.7
+    },
+    {
+      "id": "Q3",
+      "name": "critical_tickets_sla_breach_30d",
+      "rows": 15,
+      "latency_ms": 0.6
+    },
+    {
+      "id": "Q3b",
+      "name": "critical_tickets_sla_breach_30d_by_org",
+      "rows": 2,
+      "latency_ms": 0.5
+    },
+    {
+      "id": "Q4",
+      "name": "monthly_revenue_usd_by_org",
+      "rows": 3,
+      "latency_ms": 0.5
+    },
+    {
+      "id": "Q4b",
+      "name": "monthly_revenue_usd_platform",
+      "rows": 3,
+      "latency_ms": 0.5
+    },
+    {
+      "id": "Q5",
+      "name": "genai_tokens_cost_by_day",
+      "rows": 11,
+      "latency_ms": 0.5
+    },
+    {
+      "id": "X1",
+      "name": "cost_anomalies_current_month",
+      "rows": 27,
+      "latency_ms": 0.9
+    },
+    {
+      "id": "X2",
+      "name": "speed_layer_hourly_usage",
+      "rows": 12,
+      "latency_ms": 0.5
+    }
+  ],
+  "consistency_checks": [
+    {
+      "check": "Q2 ranking == 14-day aggregation of Q1 table",
+      "ok": true,
+      "services": 6,
+      "max_abs_diff_usd": 0.0
+    }
+  ]
+}

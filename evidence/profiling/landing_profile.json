@@ -1,0 +1,753 @@
+{
+  "sources": {
+    "customers_orgs": {
+      "rows": 80,
+      "columns": {
+        "org_id": {
+          "nulls": 0,
+          "distinct": 80
+        },
+        "org_name": {
+          "nulls": 0,
+          "distinct": 80
+        },
+        "industry": {
+          "nulls": 0,
+          "distinct": 10
+        },
+        "hq_region": {
+          "nulls": 0,
+          "distinct": 7
+        },
+        "plan_tier": {
+          "nulls": 0,
+          "distinct": 4
+        },
+        "is_enterprise": {
+          "nulls": 0,
+          "distinct": 2
+        },
+        "signup_date": {
+          "nulls": 0,
+          "distinct": 40
+        },
+        "sales_rep": {
+          "nulls": 0,
+          "distinct": 5
+        },
+        "lifecycle_stage": {
+          "nulls": 0,
+          "distinct": 5
+        },
+        "marketing_source": {
+          "nulls": 0,
+          "distinct": 5
+        },
+        "nps_score": {
+          "nulls": 11,
+          "distinct": 45
+        }
+      },
+      "rows_with_cast_errors": 0,
+      "top_values": {
+        "industry": [
+          [
+            "Gaming",
+            12
+          ],
+          [
+            "Manufacturing",
+            10
+          ],
+          [
+            "Education",
+            10
+          ],
+          [
+            "Government",
+            9
+          ],
+          [
+            "Retail",
+            9
+          ],
+          [
+            "Healthcare",
+            8
+          ],
+          [
+            "Fintech",
+            7
+          ],
+          [
+            "E-commerce",
+            6
+          ]
+        ],
+        "hq_region": [
+          [
+            "eu-central",
+            16
+          ],
+          [
+            "ap-south",
+            15
+          ],
+          [
+            "us-east",
+            14
+          ],
+          [
+            "ap-northeast",
+            11
+          ],
+          [
+            "sa-east",
+            10
+          ],
+          [
+            "us-west",
+            7
+          ],
+          [
+            "eu-west",
+            7
+          ]
+        ],
+        "plan_tier": [
+          [
+            "standard",
+            41
+          ],
+          [
+            "pro",
+            21
+          ],
+          [
+            "enterprise",
+            10
+          ],
+          [
+            "free",
+            8
+          ]
+        ],
+        "lifecycle_stage": [
+          [
+            "active",
+            54
+          ],
+          [
+            "at_risk",
+            11
+          ],
+          [
+            "churned",
+            6
+          ],
+          [
+            "prospect",
+            6
+          ],
+          [
+            "lead",
+            3
+          ]
+        ],
+        "marketing_source": [
+          [
+            "event",
+            21
+          ],
+          [
+            "organic",
+            17
+          ],
+          [
+            "partner",
+            16
+          ],
+          [
+            "ads",
+            14
+          ],
+          [
+            "referral",
+            12
+          ]
+        ]
+      }
+    },
+    "users": {
+      "rows": 800,
+      "columns": {
+        "user_id": {
+          "nulls": 0,
+          "distinct": 800
+        },
+        "org_id": {
+          "nulls": 0,
+          "distinct": 80
+        },
+        "email": {
+          "nulls": 0,
+          "distinct": 800
+        },
+        "role": {
+          "nulls": 0,
+          "distinct": 6
+        },
+        "active": {
+          "nulls": 0,
+          "distinct": 2
+        },
+        "created_at": {
+          "nulls": 0,
+          "distinct": 100
+        },
+        "last_login": {
+          "nulls": 139,
+          "distinct": 110
+        }
+      },
+      "rows_with_cast_errors": 0,
+      "top_values": {
+        "role": [
+          [
+            "data_engineer",
+            201
+          ],
+          [
+            "devops",
+            162
+          ],
+          [
+            "developer",
+            130
+          ],
+          [
+            "analyst",
+            113
+          ],
+          [
+            "ml_engineer",
+            105
+          ],
+          [
+            "admin",
+            89
+          ]
+        ],
+        "active": [
+          [
+            "True",
+            728
+          ],
+          [
+            "False",
+            72
+          ]
+        ]
+      }
+    },
+    "resources": {
+      "rows": 400,
+      "columns": {
+        "resource_id": {
+          "nulls": 0,
+          "distinct": 400
+        },
+        "org_id": {
+          "nulls": 0,
+          "distinct": 80
+        },
+        "service": {
+          "nulls": 0,
+          "distinct": 6
+        },
+        "region": {
+          "nulls": 0,
+          "distinct": 7
+        },
+        "created_at": {
+          "nulls": 0,
+          "distinct": 106
+        },
+        "state": {
+          "nulls": 0,
+          "distinct": 3
+        },
+        "tags_json": {
+          "nulls": 83,
+          "distinct": 16
+        }
+      },
+      "rows_with_cast_errors": 0,
+      "top_values": {
+        "service": [
+          [
+            "compute",
+            116
+          ],
+          [
+            "storage",
+            71
+          ],
+          [
+            "database",
+            68
+          ],
+          [
+            "networking",
+            64
+          ],
+          [
+            "analytics",
+            42
+          ],
+          [
+            "genai",
+            39
+          ]
+        ],
+        "region": [
+          [
+            "ap-northeast",
+            72
+          ],
+          [
+            "us-east",
+            69
+          ],
+          [
+            "us-west",
+            61
+          ],
+          [
+            "sa-east",
+            57
+          ],
+          [
+            "ap-south",
+            55
+          ],
+          [
+            "eu-west",
+            46
+          ],
+          [
+            "eu-central",
+            40
+          ]
+        ],
+        "state": [
+          [
+            "running",
+            242
+          ],
+          [
+            "stopped",
+            119
+          ],
+          [
+            "terminated",
+            39
+          ]
+        ]
+      }
+    },
+    "support_tickets": {
+      "rows": 1000,
+      "columns": {
+        "ticket_id": {
+          "nulls": 0,
+          "distinct": 1000
+        },
+        "org_id": {
+          "nulls": 0,
+          "distinct": 80
+        },
+        "category": {
+          "nulls": 0,
+          "distinct": 6
+        },
+        "severity": {
+          "nulls": 0,
+          "distinct": 4
+        },
+        "created_at": {
+          "nulls": 0,
+          "distinct": 115
+        },
+        "resolved_at": {
+          "nulls": 240,
+          "distinct": 125
+        },
+        "csat": {
+          "nulls": 254,
+          "distinct": 8
+        },
+        "sla_breached": {
+          "nulls": 0,
+          "distinct": 2
+        }
+      },
+      "rows_with_cast_errors": 0,
+      "top_values": {
+        "category": [
+          [
+            "integration",
+            181
+          ],
+          [
+            "billing",
+            180
+          ],
+          [
+            "availability",
+            165
+          ],
+          [
+            "usability",
+            161
+          ],
+          [
+            "performance",
+            158
+          ],
+          [
+            "security",
+            155
+          ]
+        ],
+        "severity": [
+          [
+            "low",
+            412
+          ],
+          [
+            "medium",
+            328
+          ],
+          [
+            "high",
+            204
+          ],
+          [
+            "critical",
+            56
+          ]
+        ],
+        "csat": [
+          [
+            null,
+            254
+          ],
+          [
+            "3.0",
+            242
+          ],
+          [
+            "4.0",
+            197
+          ],
+          [
+            "2.0",
+            127
+          ],
+          [
+            "5.0",
+            95
+          ],
+          [
+            "1.0",
+            45
+          ],
+          [
+            "6.0",
+            28
+          ],
+          [
+            "0.0",
+            11
+          ]
+        ],
+        "sla_breached": [
+          [
+            "False",
+            905
+          ],
+          [
+            "True",
+            95
+          ]
+        ]
+      }
+    },
+    "marketing_touches": {
+      "rows": 1500,
+      "columns": {
+        "touch_id": {
+          "nulls": 0,
+          "distinct": 1500
+        },
+        "org_id": {
+          "nulls": 0,
+          "distinct": 80
+        },
+        "campaign": {
+          "nulls": 0,
+          "distinct": 6
+        },
+        "channel": {
+          "nulls": 0,
+          "distinct": 4
+        },
+        "timestamp": {
+          "nulls": 0,
+          "distinct": 120
+        },
+        "clicked": {
+          "nulls": 0,
+          "distinct": 2
+        },
+        "converted": {
+          "nulls": 0,
+          "distinct": 2
+        }
+      },
+      "rows_with_cast_errors": 0,
+      "top_values": {
+        "campaign": [
+          [
+            "upgrade_enterprise",
+            271
+          ],
+          [
+            "webinar_finops",
+            263
+          ],
+          [
+            "genai_launch",
+            252
+          ],
+          [
+            "welcome",
+            247
+          ],
+          [
+            "upgrade_pro",
+            245
+          ],
+          [
+            "security_week",
+            222
+          ]
+        ],
+        "channel": [
+          [
+            "event",
+            401
+          ],
+          [
+            "email",
+            385
+          ],
+          [
+            "ads",
+            358
+          ],
+          [
+            "in_app",
+            356
+          ]
+        ]
+      }
+    },
+    "nps_surveys": {
+      "rows": 92,
+      "columns": {
+        "org_id": {
+          "nulls": 0,
+          "distinct": 60
+        },
+        "survey_date": {
+          "nulls": 0,
+          "distinct": 57
+        },
+        "nps_score": {
+          "nulls": 19,
+          "distinct": 41
+        },
+        "comment": {
+          "nulls": 10,
+          "distinct": 6
+        }
+      },
+      "rows_with_cast_errors": 0,
+      "top_values": {
+        "comment": [
+          [
+            "Missing features",
+            20
+          ],
+          [
+            "Love genAI features",
+            14
+          ],
+          [
+            "Stable but slow",
+            13
+          ],
+          [
+            "Complex billing",
+            13
+          ],
+          [
+            "Too expensive",
+            12
+          ],
+          [
+            "Great support",
+            10
+          ],
+          [
+            null,
+            10
+          ]
+        ]
+      }
+    },
+    "billing_monthly": {
+      "rows": 240,
+      "columns": {
+        "invoice_id": {
+          "nulls": 0,
+          "distinct": 240
+        },
+        "org_id": {
+          "nulls": 0,
+          "distinct": 80
+        },
+        "month": {
+          "nulls": 0,
+          "distinct": 3
+        },
+        "subtotal": {
+          "nulls": 0,
+          "distinct": 240
+        },
+        "credits": {
+          "nulls": 137,
+          "distinct": 100
+        },
+        "taxes": {
+          "nulls": 0,
+          "distinct": 240
+        },
+        "currency": {
+          "nulls": 0,
+          "distinct": 3
+        },
+        "exchange_rate_to_usd": {
+          "nulls": 0,
+          "distinct": 208
+        }
+      },
+      "rows_with_cast_errors": 0,
+      "top_values": {
+        "month": [
+          [
+            "2025-06-01",
+            80
+          ],
+          [
+            "2025-08-01",
+            80
+          ],
+          [
+            "2025-07-01",
+            80
+          ]
+        ],
+        "currency": [
+          [
+            "USD",
+            160
+          ],
+          [
+            "ARS",
+            51
+          ],
+          [
+            "EUR",
+            29
+          ]
+        ]
+      }
+    }
+  },
+  "usage_events": {
+    "rows": 43200,
+    "files": 120,
+    "distinct_event_ids": 43200,
+    "event_ts_range": [
+      "2025-07-03 00:02:00",
+      "2025-08-31 23:58:00"
+    ],
+    "first_file_event_ts_range": [
+      "2025-07-03 00:08:00",
+      "2025-08-31 16:32:00"
+    ],
+    "schema_version": {
+      "1": 10800,
+      "2": 32400
+    },
+    "first_v2_ts": "2025-07-18 00:01:00",
+    "value_null": 877,
+    "value_as_text": 1309,
+    "unit_null_with_value": 2038,
+    "cost_below_minus_0_01": 211,
+    "cost_quantiles": [
+      0.0,
+      1.0004,
+      16.4675,
+      317.4308
+    ],
+    "lateness_hours_quantiles": {
+      "p50": 712.9,
+      "p90": 1293.5,
+      "p99": 1423.6333333333334,
+      "max": 1439.9
+    },
+    "events_later_than": {
+      "gt_1h": 42801,
+      "gt_24h": 42118,
+      "gt_168h": 37831,
+      "gt_720h": 21421
+    },
+    "by_service": {
+      "storage": 7614,
+      "database": 7419,
+      "networking": 6921,
+      "analytics": 4590,
+      "compute": 12498,
+      "genai": 4158
+    },
+    "by_region": {
+      "us-west": 6384,
+      "eu-central": 4410,
+      "us-east": 7566,
+      "ap-northeast": 7773,
+      "ap-south": 5943,
+      "sa-east": 6270,
+      "eu-west": 4854
+    },
+    "by_unit": {
+      "gb_hours": 12342,
+      "hours": 10187,
+      "None": 2075,
+      "count": 18596
+    }
+  }
+}

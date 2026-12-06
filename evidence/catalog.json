@@ -1,0 +1,2670 @@
+[
+  {
+    "zone": "bronze",
+    "table": "billing_monthly",
+    "path": "data/lake/bronze/billing_monthly",
+    "rows": 240,
+    "files": 1,
+    "bytes": 12468,
+    "partitions": 1,
+    "partition_by": [
+      "ingest_date"
+    ],
+    "owner": "Data Engineering (ingesta)",
+    "schema": [
+      {
+        "name": "invoice_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "month",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "subtotal",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "credits",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "taxes",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "currency",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "exchange_rate_to_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "bronze",
+    "table": "customers_orgs",
+    "path": "data/lake/bronze/customers_orgs",
+    "rows": 80,
+    "files": 1,
+    "bytes": 7164,
+    "partitions": 1,
+    "partition_by": [
+      "ingest_date"
+    ],
+    "owner": "Data Engineering (ingesta)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_name",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "industry",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "hq_region",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "plan_tier",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "is_enterprise",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "signup_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sales_rep",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "lifecycle_stage",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "marketing_source",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "nps_score",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "bronze",
+    "table": "marketing_touches",
+    "path": "data/lake/bronze/marketing_touches",
+    "rows": 1500,
+    "files": 1,
+    "bytes": 23342,
+    "partitions": 1,
+    "partition_by": [
+      "ingest_date"
+    ],
+    "owner": "Data Engineering (ingesta)",
+    "schema": [
+      {
+        "name": "touch_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "campaign",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "timestamp",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "clicked",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "converted",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "bronze",
+    "table": "nps_surveys",
+    "path": "data/lake/bronze/nps_surveys",
+    "rows": 92,
+    "files": 1,
+    "bytes": 4111,
+    "partitions": 1,
+    "partition_by": [
+      "ingest_date"
+    ],
+    "owner": "Data Engineering (ingesta)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "survey_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "nps_score",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "comment",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "bronze",
+    "table": "resources",
+    "path": "data/lake/bronze/resources",
+    "rows": 400,
+    "files": 1,
+    "bytes": 12053,
+    "partitions": 1,
+    "partition_by": [
+      "ingest_date"
+    ],
+    "owner": "Data Engineering (ingesta)",
+    "schema": [
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "region",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "state",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "tags_json",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "bronze",
+    "table": "support_tickets",
+    "path": "data/lake/bronze/support_tickets",
+    "rows": 1000,
+    "files": 1,
+    "bytes": 19269,
+    "partitions": 1,
+    "partition_by": [
+      "ingest_date"
+    ],
+    "owner": "Data Engineering (ingesta)",
+    "schema": [
+      {
+        "name": "ticket_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "category",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "severity",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "resolved_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "csat",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sla_breached",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "bronze",
+    "table": "usage_events",
+    "path": "data/lake/bronze/usage_events",
+    "rows": 43200,
+    "files": 1800,
+    "bytes": 12773192,
+    "partitions": 60,
+    "partition_by": [
+      "event_date"
+    ],
+    "owner": "Data Engineering (ingesta)",
+    "schema": [
+      {
+        "name": "event_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_ts_raw",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "region",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "metric",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "value",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "unit",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cost_usd_increment",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "schema_version",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "carbon_kg",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "genai_tokens",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": false,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": false,
+        "classification": "internal"
+      },
+      {
+        "name": "event_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": false,
+        "classification": "internal"
+      },
+      {
+        "name": "event_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "bronze",
+    "table": "users",
+    "path": "data/lake/bronze/users",
+    "rows": 800,
+    "files": 1,
+    "bytes": 24078,
+    "partitions": 1,
+    "partition_by": [
+      "ingest_date"
+    ],
+    "owner": "Data Engineering (ingesta)",
+    "schema": [
+      {
+        "name": "user_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "email",
+        "type": "string",
+        "nullable": true,
+        "classification": "PII"
+      },
+      {
+        "name": "role",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "active",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "last_login",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "silver",
+    "table": "billing_monthly",
+    "path": "data/lake/silver/billing_monthly",
+    "rows": 240,
+    "files": 1,
+    "bytes": 17608,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (conformado)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "currency",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "billing_month",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "invoice_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "subtotal",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "credits",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "taxes",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "fx_rate_to_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "fx_source",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "fx_rate_overridden",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "subtotal_sign_corrected",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "taxes_imputed",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "subtotal_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "credits_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "taxes_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "total_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_taxes_present",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_subtotal_sign_ok",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_usd_rate_is_one",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "silver",
+    "table": "dim_orgs",
+    "path": "data/lake/silver/dim_orgs",
+    "rows": 80,
+    "files": 1,
+    "bytes": 12586,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (conformado)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_name",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "industry",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "hq_region",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "plan_tier",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "is_enterprise",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "signup_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sales_rep",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "lifecycle_stage",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "marketing_source",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "nps_score",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "row_hash",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "valid_from",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "valid_to",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "is_current",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "silver",
+    "table": "dim_resources",
+    "path": "data/lake/silver/dim_resources",
+    "rows": 400,
+    "files": 1,
+    "bytes": 10694,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (conformado)",
+    "schema": [
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "region",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "state",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "tags",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "tag_env",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "tag_costcenter",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "is_pii_tagged",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_region_known",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "silver",
+    "table": "dim_users",
+    "path": "data/lake/silver/dim_users",
+    "rows": 800,
+    "files": 1,
+    "bytes": 68729,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (conformado)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "user_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "email_sha256",
+        "type": "string",
+        "nullable": true,
+        "classification": "pseudonymized"
+      },
+      {
+        "name": "email_domain",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "role",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "active",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "last_login",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "silver",
+    "table": "marketing_touches",
+    "path": "data/lake/silver/marketing_touches",
+    "rows": 1500,
+    "files": 1,
+    "bytes": 24244,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (conformado)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "touch_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "touch_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "touch_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "channel",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "campaign",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "clicked",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "converted",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_converted_parseable",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "silver",
+    "table": "nps_surveys",
+    "path": "data/lake/silver/nps_surveys",
+    "rows": 73,
+    "files": 1,
+    "bytes": 4587,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (conformado)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "survey_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "nps_score",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "comment",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "survey_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "nps_band",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "silver",
+    "table": "support_tickets",
+    "path": "data/lake/silver/support_tickets",
+    "rows": 1000,
+    "files": 1,
+    "bytes": 22615,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (conformado)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ticket_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "category",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "severity",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "resolved_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "csat",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "created_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sla_target_hours",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "resolution_days",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sla_breached",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sla_source",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_csat_in_range",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_sla_from_source",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "silver",
+    "table": "usage_events",
+    "path": "data/lake/silver/usage_events",
+    "rows": 40956,
+    "files": 60,
+    "bytes": 2773962,
+    "partitions": 60,
+    "partition_by": [
+      "event_date"
+    ],
+    "owner": "Data Engineering (conformado)",
+    "schema": [
+      {
+        "name": "event_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_hour",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_name",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "plan_tier",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "industry",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "region",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "metric",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "value",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "unit",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cost_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "requests",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cpu_hours",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "storage_gb_hours",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "genai_tokens",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "carbon_kg",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "schema_version",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "is_late_recovered",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_region_known",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_value_present",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_small_negative_cost",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "anomaly_model_metrics",
+    "path": "data/lake/gold/anomaly_model_metrics",
+    "rows": 3,
+    "files": 1,
+    "bytes": 2625,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "FinOps",
+    "schema": [
+      {
+        "name": "method",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "precision",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "recall",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "f1",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "tp",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "fp",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "fn",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "real_days_flagged",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "is_chosen",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "cost_anomaly_mart",
+    "path": "data/lake/gold/cost_anomaly_mart",
+    "rows": 11050,
+    "files": 2,
+    "bytes": 538005,
+    "partitions": 2,
+    "partition_by": [
+      "usage_month"
+    ],
+    "owner": "FinOps",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "usage_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_name",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "daily_cost_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "history_days",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "baseline_median",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "log_ratio",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "lr_median",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "lr_mean",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "lr_std",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "lr_p_high",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "lr_mad",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "robust_z",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "zscore",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "flag_mad",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "flag_zscore",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "flag_percentile",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "is_anomaly",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "anomaly_score",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "anomaly_method",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "expected_cost_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cost_delta_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "usage_month",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "genai_tokens_by_org_date",
+    "path": "data/lake/gold/genai_tokens_by_org_date",
+    "rows": 1131,
+    "files": 1,
+    "bytes": 33001,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Producto/Usage",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "genai_tokens",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "genai_requests",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "genai_cost_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "carbon_kg",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "events_with_tokens",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "events",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cost_per_1k_tokens_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "tokens_measured",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "org_daily_usage_by_service",
+    "path": "data/lake/gold/org_daily_usage_by_service",
+    "rows": 11050,
+    "files": 2,
+    "bytes": 291093,
+    "partitions": 2,
+    "partition_by": [
+      "usage_month"
+    ],
+    "owner": "FinOps",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "usage_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_name",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "plan_tier",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "events",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "daily_cost_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "requests",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cpu_hours",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "storage_gb_hours",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "genai_tokens",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "carbon_kg",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "late_recovered_events",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "schema_v2_share",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "usage_month",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "revenue_by_month",
+    "path": "data/lake/gold/revenue_by_month",
+    "rows": 3,
+    "files": 1,
+    "bytes": 2207,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "FinOps",
+    "schema": [
+      {
+        "name": "month",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "subtotal_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "credits_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "taxes_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "revenue_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "orgs",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "invoices",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "revenue_by_org_month",
+    "path": "data/lake/gold/revenue_by_org_month",
+    "rows": 240,
+    "files": 1,
+    "bytes": 12482,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "FinOps",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "month",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "currency",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "fx_rate_to_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "fx_source",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "subtotal_local",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "subtotal_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "credits_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "taxes_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "revenue_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "invoices",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "taxes_imputed",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "usage_cost_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "tickets_by_org_date",
+    "path": "data/lake/gold/tickets_by_org_date",
+    "rows": 984,
+    "files": 1,
+    "bytes": 8699,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Soporte",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "severity",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "tickets",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "open_tickets",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sla_breached",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sla_breach_rate",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "avg_csat",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "csat_responses",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "avg_resolution_days",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "tickets_by_severity_date",
+    "path": "data/lake/gold/tickets_by_severity_date",
+    "rows": 364,
+    "files": 1,
+    "bytes": 5924,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Soporte",
+    "schema": [
+      {
+        "name": "severity",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "tickets",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "open_tickets",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sla_breached",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "sla_breach_rate",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "avg_csat",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "csat_responses",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "avg_resolution_days",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "gold",
+    "table": "top_services_by_org_14d",
+    "path": "data/lake/gold/top_services_by_org_14d",
+    "rows": 15599,
+    "files": 2,
+    "bytes": 109450,
+    "partitions": 2,
+    "partition_by": [
+      "as_of_month"
+    ],
+    "owner": "FinOps",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "as_of_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cost_window_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "days_with_usage",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "rank",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "window_days",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "as_of_month",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "quarantine",
+    "table": "nps_surveys",
+    "path": "data/lake/quarantine/nps_surveys",
+    "rows": 19,
+    "files": 1,
+    "bytes": 3814,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (calidad)",
+    "schema": [
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "survey_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "nps_score",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "comment",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "survey_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_org_found",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "nps_band",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_failed_rules",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_checked_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "quarantine",
+    "table": "usage_events",
+    "path": "data/lake/quarantine/usage_events",
+    "rows": 2244,
+    "files": 1,
+    "bytes": 128102,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (calidad)",
+    "schema": [
+      {
+        "name": "event_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_hour",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_name",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "plan_tier",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "industry",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "region",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "metric",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "value",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "unit",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cost_usd",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "requests",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cpu_hours",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "storage_gb_hours",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "genai_tokens",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "carbon_kg",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "schema_version",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "is_late_recovered",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "_org_found",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_failed_rules",
+        "type": "array<string>",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_region_known",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_value_present",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_small_negative_cost",
+        "type": "boolean",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_checked_at",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      }
+    ]
+  },
+  {
+    "zone": "quarantine",
+    "table": "usage_events_stream",
+    "path": "data/lake/quarantine/usage_events_stream",
+    "rows": 0,
+    "files": 30,
+    "bytes": 63900,
+    "partitions": 0,
+    "partition_by": [],
+    "owner": "Data Engineering (calidad)",
+    "schema": [
+      {
+        "name": "event_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_ts_raw",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "org_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "service",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "region",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "metric",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "value",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "unit",
+        "type": "string",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "cost_usd_increment",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "schema_version",
+        "type": "int",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "carbon_kg",
+        "type": "double",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "genai_tokens",
+        "type": "bigint",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "source_file",
+        "type": "string",
+        "nullable": false,
+        "classification": "internal"
+      },
+      {
+        "name": "_cast_errors",
+        "type": "array<string>",
+        "nullable": false,
+        "classification": "internal"
+      },
+      {
+        "name": "event_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "event_date",
+        "type": "date",
+        "nullable": true,
+        "classification": "internal"
+      },
+      {
+        "name": "ingest_ts",
+        "type": "timestamp",
+        "nullable": false,
+        "classification": "internal"
+      },
+      {
+        "name": "dq_failed_rules",
+        "type": "array<string>",
+        "nullable": false,
+        "classification": "internal"
+      }
+    ]
+  }
+]

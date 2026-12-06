@@ -1,0 +1,3 @@
+............................                                             [100%]
+-------------- generated xml file: /app/evidence/tests/junit.xml ---------------
+28 passed in 8.73s

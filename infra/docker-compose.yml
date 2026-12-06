@@ -1,0 +1,44 @@
+name: cloud-provider-analytics
+
+services:
+  cassandra:
+    image: cassandra:4.1
+    container_name: cpa-cassandra
+    environment:
+      CASSANDRA_CLUSTER_NAME: cpa-local
+      MAX_HEAP_SIZE: 1G
+      HEAP_NEWSIZE: 256M
+    ports:
+      - "127.0.0.1:9042:9042"
+    volumes:
+      - cassandra-data:/var/lib/cassandra
+      - ../cql:/cql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh -e 'DESCRIBE KEYSPACES' > /dev/null 2>&1"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 40s
+
+  pipeline:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    image: cpa-pipeline:local
+    container_name: cpa-pipeline
+    depends_on:
+      cassandra:
+        condition: service_healthy
+    env_file:
+      - path: ../config/.env
+        required: false
+    environment:
+      SERVING_BACKEND: ${SERVING_BACKEND:-cassandra}
+      CASSANDRA_HOSTS: ${CASSANDRA_HOSTS:-cassandra}
+      CASSANDRA_PORT: ${CASSANDRA_PORT:-9042}
+    volumes:
+      - ..:/app
+    working_dir: /app
+
+volumes:
+  cassandra-data:

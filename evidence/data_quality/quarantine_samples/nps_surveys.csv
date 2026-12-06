@@ -1,0 +1,6 @@
+org_id,survey_date,nps_score,comment,_cast_errors,survey_id,_org_found,nps_band,dq_failed_rules
+org_0lzjjege,2025-08-08,,Stable but slow,,38cf835929b4bb58,True,,nps_score_present
+org_253j2d54,2025-08-05,,Stable but slow,,876b38bea7e3d2f1,True,,nps_score_present
+org_41ibljh7,2025-08-11,,Missing features,,8bbf856c704e37ee,True,,nps_score_present
+org_53lc58dr,2025-07-01,,Great support,,c281bb31173e3bb7,True,,nps_score_present
+org_5935a0l7,2025-08-21,,Great support,,ef3f97b8eca23746,True,,nps_score_present

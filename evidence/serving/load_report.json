@@ -1,0 +1,47 @@
+{
+  "org_daily_usage_by_service": {
+    "gold_rows_sent": 11050,
+    "cassandra_rows_before": 11050,
+    "cassandra_rows_after": 11050
+  },
+  "top_services_by_org_14d": {
+    "gold_rows_sent": 15599,
+    "cassandra_rows_before": 15599,
+    "cassandra_rows_after": 15599
+  },
+  "tickets_by_severity_date": {
+    "gold_rows_sent": 364,
+    "cassandra_rows_before": 364,
+    "cassandra_rows_after": 364
+  },
+  "tickets_by_org_date": {
+    "gold_rows_sent": 984,
+    "cassandra_rows_before": 984,
+    "cassandra_rows_after": 984
+  },
+  "revenue_by_org_month": {
+    "gold_rows_sent": 240,
+    "cassandra_rows_before": 240,
+    "cassandra_rows_after": 240
+  },
+  "revenue_by_month": {
+    "gold_rows_sent": 3,
+    "cassandra_rows_before": 3,
+    "cassandra_rows_after": 3
+  },
+  "genai_tokens_by_org_date": {
+    "gold_rows_sent": 1131,
+    "cassandra_rows_before": 1131,
+    "cassandra_rows_after": 1131
+  },
+  "cost_anomaly_mart": {
+    "gold_rows_sent": 11050,
+    "cassandra_rows_before": 11050,
+    "cassandra_rows_after": 11050
+  },
+  "cost_anomalies_by_month": {
+    "gold_rows_sent": 43,
+    "cassandra_rows_before": 43,
+    "cassandra_rows_after": 43
+  }
+}

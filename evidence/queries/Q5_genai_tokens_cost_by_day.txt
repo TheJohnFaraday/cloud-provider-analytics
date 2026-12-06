@@ -1,0 +1,19 @@
+-- Q5: Tokens GenAI y costo estimado por día (cuando existan)
+-- backend: cassandra
+-- latency_ms: 0.5
+SELECT date, genai_tokens, genai_requests, genai_cost_usd, cost_per_1k_tokens_usd, tokens_measured FROM cloud_analytics.genai_tokens_by_org_date WHERE org_id = 'org_53lc58dr' AND date >= '2025-08-18' AND date <= '2025-08-31';
+
+date       | genai_tokens | genai_requests | genai_cost_usd | cost_per_1k_tokens_usd | tokens_measured
+-----------+--------------+----------------+----------------+------------------------+----------------
+2025-08-31 | 2208         | 112.0000       | 15.1432        | 6.8583                 | True           
+2025-08-30 | 1527         | 243.0000       | 33.0729        | 21.6587                | True           
+2025-08-28 | 2155         | 120.0000       | 14.9901        | 6.9560                 | True           
+2025-08-27 | 2556         | 349.0000       | 43.6883        | 17.0924                | True           
+2025-08-26 | 1958         | null           | 1.8175         | 0.9282                 | True           
+2025-08-23 | 5407         | 364.0000       | 55.4541        | 10.2560                | True           
+2025-08-22 | 2690         | null           | 3.8063         | 1.4150                 | True           
+2025-08-21 | 2414         | 123.0000       | 20.5782        | 8.5245                 | True           
+2025-08-20 | 3943         | 128.0000       | 18.1929        | 4.6140                 | True           
+2025-08-19 | 4258         | 370.0000       | 37.9091        | 8.9030                 | True           
+2025-08-18 | 1912         | 97.0000        | 11.7629        | 6.1521                 | True           
+(11 rows)

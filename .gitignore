@@ -1,0 +1,27 @@
+# Secrets
+config/.env
+*.zip
+!data/source/*.zip
+secure-connect-*
+
+# Generated data (regenerable with `make data` / `make pipeline`)
+data/landing/*
+data/lake/
+data/_checkpoints/
+data/_meta/
+!data/**/.gitkeep
+logs/
+
+# Python / Spark
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+spark-warehouse/
+metastore_db/
+derby.log
+.ipynb_checkpoints/
+.DS_Store
+
+# Course material and local copies (E1 is kept in docs/entregas/)
+/*.pdf

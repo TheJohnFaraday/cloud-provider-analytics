@@ -1,0 +1,39 @@
+[
+ {
+  "id": "e80d2acf-8cd7-47bc-afe2-8ade716b5f24",
+  "runId": "86f1b4e8-4f46-4762-a20e-ca753f93a936",
+  "name": "speed_usage_hourly",
+  "timestamp": "2026-12-06T15:36:53.942Z",
+  "batchId": 30,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "latestOffset": 0,
+   "triggerExecution": 6
+  },
+  "eventTime": {
+   "watermark": "2025-07-01T23:58:00.000Z"
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 29
+    },
+    "endOffset": {
+     "logOffset": 29
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ }
+]

@@ -1,0 +1,10 @@
+-- Q3b: Variante por organización de Q3 (misma métrica, grano org_id/date/severity)
+-- backend: cassandra
+-- latency_ms: 0.5
+SELECT date, tickets, sla_breached, sla_breach_rate, avg_csat FROM cloud_analytics.tickets_by_org_date WHERE org_id = 'org_w3zp08j3' AND severity = 'critical' AND date >= '2025-08-02' AND date <= '2025-08-31';
+
+date       | tickets | sla_breached | sla_breach_rate | avg_csat
+-----------+---------+--------------+-----------------+---------
+2025-08-23 | 1       | 0            | 0.0000          | 4.0000  
+2025-08-08 | 1       | 0            | 0.0000          | 3.0000  
+(2 rows)

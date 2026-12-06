@@ -1,0 +1,1170 @@
+[
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:33.423Z",
+  "batchId": 0,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 2840.2366863905327,
+  "durationMs": {
+   "addBatch": 380,
+   "commitOffsets": 26,
+   "getBatch": 5,
+   "latestOffset": 16,
+   "queryPlanning": 59,
+   "triggerExecution": 507,
+   "walCommit": 17
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": null,
+    "endOffset": {
+     "logOffset": 0
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 2840.2366863905327
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:33.936Z",
+  "batchId": 1,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2807.017543859649,
+  "processedRowsPerSecond": 2834.6456692913384,
+  "durationMs": {
+   "addBatch": 347,
+   "commitOffsets": 17,
+   "getBatch": 10,
+   "latestOffset": 25,
+   "queryPlanning": 76,
+   "triggerExecution": 508,
+   "walCommit": 31
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 0
+    },
+    "endOffset": {
+     "logOffset": 1
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2807.017543859649,
+    "processedRowsPerSecond": 2834.6456692913384
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:34.445Z",
+  "batchId": 2,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2829.0766208251475,
+  "processedRowsPerSecond": 4067.796610169492,
+  "durationMs": {
+   "addBatch": 241,
+   "commitOffsets": 27,
+   "getBatch": 5,
+   "latestOffset": 15,
+   "queryPlanning": 47,
+   "triggerExecution": 354,
+   "walCommit": 15
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 1
+    },
+    "endOffset": {
+     "logOffset": 2
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2829.0766208251475,
+    "processedRowsPerSecond": 4067.796610169492
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:34.799Z",
+  "batchId": 3,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4067.796610169492,
+  "processedRowsPerSecond": 3769.633507853403,
+  "durationMs": {
+   "addBatch": 247,
+   "commitOffsets": 19,
+   "getBatch": 4,
+   "latestOffset": 19,
+   "queryPlanning": 40,
+   "triggerExecution": 382,
+   "walCommit": 52
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 2
+    },
+    "endOffset": {
+     "logOffset": 3
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4067.796610169492,
+    "processedRowsPerSecond": 3769.633507853403
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:35.182Z",
+  "batchId": 4,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3759.7911227154045,
+  "processedRowsPerSecond": 4721.311475409836,
+  "durationMs": {
+   "addBatch": 212,
+   "commitOffsets": 25,
+   "getBatch": 5,
+   "latestOffset": 20,
+   "queryPlanning": 21,
+   "triggerExecution": 305,
+   "walCommit": 22
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 3
+    },
+    "endOffset": {
+     "logOffset": 4
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3759.7911227154045,
+    "processedRowsPerSecond": 4721.311475409836
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:35.487Z",
+  "batchId": 5,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4721.311475409836,
+  "processedRowsPerSecond": 2851.4851485148515,
+  "durationMs": {
+   "addBatch": 395,
+   "commitOffsets": 19,
+   "getBatch": 5,
+   "latestOffset": 26,
+   "queryPlanning": 29,
+   "triggerExecution": 505,
+   "walCommit": 26
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 4
+    },
+    "endOffset": {
+     "logOffset": 5
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4721.311475409836,
+    "processedRowsPerSecond": 2851.4851485148515
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:35.992Z",
+  "batchId": 6,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2851.4851485148515,
+  "processedRowsPerSecond": 4363.636363636363,
+  "durationMs": {
+   "addBatch": 219,
+   "commitOffsets": 36,
+   "getBatch": 5,
+   "latestOffset": 23,
+   "queryPlanning": 27,
+   "triggerExecution": 330,
+   "walCommit": 19
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 5
+    },
+    "endOffset": {
+     "logOffset": 6
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2851.4851485148515,
+    "processedRowsPerSecond": 4363.636363636363
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:36.322Z",
+  "batchId": 7,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4363.636363636363,
+  "processedRowsPerSecond": 4660.194174757282,
+  "durationMs": {
+   "addBatch": 209,
+   "commitOffsets": 29,
+   "getBatch": 5,
+   "latestOffset": 25,
+   "queryPlanning": 20,
+   "triggerExecution": 309,
+   "walCommit": 20
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 6
+    },
+    "endOffset": {
+     "logOffset": 7
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4363.636363636363,
+    "processedRowsPerSecond": 4660.194174757282
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:36.632Z",
+  "batchId": 8,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4645.1612903225805,
+  "processedRowsPerSecond": 4897.95918367347,
+  "durationMs": {
+   "addBatch": 157,
+   "commitOffsets": 23,
+   "getBatch": 6,
+   "latestOffset": 38,
+   "queryPlanning": 45,
+   "triggerExecution": 294,
+   "walCommit": 25
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 7
+    },
+    "endOffset": {
+     "logOffset": 8
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4645.1612903225805,
+    "processedRowsPerSecond": 4897.95918367347
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:36.927Z",
+  "batchId": 9,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4881.35593220339,
+  "processedRowsPerSecond": 4173.913043478261,
+  "durationMs": {
+   "addBatch": 193,
+   "commitOffsets": 29,
+   "getBatch": 4,
+   "latestOffset": 66,
+   "queryPlanning": 21,
+   "triggerExecution": 345,
+   "walCommit": 30
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 8
+    },
+    "endOffset": {
+     "logOffset": 9
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4881.35593220339,
+    "processedRowsPerSecond": 4173.913043478261
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:37.272Z",
+  "batchId": 10,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4173.913043478261,
+  "processedRowsPerSecond": 4542.586750788643,
+  "durationMs": {
+   "addBatch": 186,
+   "commitOffsets": 25,
+   "getBatch": 7,
+   "latestOffset": 33,
+   "queryPlanning": 42,
+   "triggerExecution": 317,
+   "walCommit": 22
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 9
+    },
+    "endOffset": {
+     "logOffset": 10
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4173.913043478261,
+    "processedRowsPerSecond": 4542.586750788643
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:37.589Z",
+  "batchId": 11,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4542.586750788643,
+  "processedRowsPerSecond": 4615.384615384615,
+  "durationMs": {
+   "addBatch": 183,
+   "commitOffsets": 30,
+   "getBatch": 7,
+   "latestOffset": 28,
+   "queryPlanning": 26,
+   "triggerExecution": 312,
+   "walCommit": 33
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 10
+    },
+    "endOffset": {
+     "logOffset": 11
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4542.586750788643,
+    "processedRowsPerSecond": 4615.384615384615
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:37.901Z",
+  "batchId": 12,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4615.384615384615,
+  "processedRowsPerSecond": 6457.399103139013,
+  "durationMs": {
+   "addBatch": 123,
+   "commitOffsets": 19,
+   "getBatch": 4,
+   "latestOffset": 24,
+   "queryPlanning": 27,
+   "triggerExecution": 223,
+   "walCommit": 23
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 11
+    },
+    "endOffset": {
+     "logOffset": 12
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4615.384615384615,
+    "processedRowsPerSecond": 6457.399103139013
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:38.125Z",
+  "batchId": 13,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 6428.571428571428,
+  "processedRowsPerSecond": 4444.444444444444,
+  "durationMs": {
+   "addBatch": 213,
+   "commitOffsets": 30,
+   "getBatch": 6,
+   "latestOffset": 19,
+   "queryPlanning": 30,
+   "triggerExecution": 324,
+   "walCommit": 24
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 12
+    },
+    "endOffset": {
+     "logOffset": 13
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 6428.571428571428,
+    "processedRowsPerSecond": 4444.444444444444
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:38.450Z",
+  "batchId": 14,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4430.7692307692305,
+  "processedRowsPerSecond": 6153.846153846153,
+  "durationMs": {
+   "addBatch": 136,
+   "commitOffsets": 18,
+   "getBatch": 6,
+   "latestOffset": 25,
+   "queryPlanning": 27,
+   "triggerExecution": 234,
+   "walCommit": 22
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 13
+    },
+    "endOffset": {
+     "logOffset": 14
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4430.7692307692305,
+    "processedRowsPerSecond": 6153.846153846153
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:38.684Z",
+  "batchId": 15,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 6153.846153846153,
+  "processedRowsPerSecond": 5179.856115107913,
+  "durationMs": {
+   "addBatch": 179,
+   "commitOffsets": 24,
+   "getBatch": 6,
+   "latestOffset": 17,
+   "queryPlanning": 20,
+   "triggerExecution": 278,
+   "walCommit": 31
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 14
+    },
+    "endOffset": {
+     "logOffset": 15
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 6153.846153846153,
+    "processedRowsPerSecond": 5179.856115107913
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:38.962Z",
+  "batchId": 16,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 5179.856115107913,
+  "processedRowsPerSecond": 6486.486486486487,
+  "durationMs": {
+   "addBatch": 117,
+   "commitOffsets": 15,
+   "getBatch": 14,
+   "latestOffset": 22,
+   "queryPlanning": 33,
+   "triggerExecution": 222,
+   "walCommit": 19
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 15
+    },
+    "endOffset": {
+     "logOffset": 16
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 5179.856115107913,
+    "processedRowsPerSecond": 6486.486486486487
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:39.184Z",
+  "batchId": 17,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 6486.486486486487,
+  "processedRowsPerSecond": 5294.117647058823,
+  "durationMs": {
+   "addBatch": 173,
+   "commitOffsets": 29,
+   "getBatch": 7,
+   "latestOffset": 15,
+   "queryPlanning": 22,
+   "triggerExecution": 272,
+   "walCommit": 21
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 16
+    },
+    "endOffset": {
+     "logOffset": 17
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 6486.486486486487,
+    "processedRowsPerSecond": 5294.117647058823
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:39.456Z",
+  "batchId": 18,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 5294.117647058823,
+  "processedRowsPerSecond": 6824.644549763033,
+  "durationMs": {
+   "addBatch": 122,
+   "commitOffsets": 16,
+   "getBatch": 4,
+   "latestOffset": 26,
+   "queryPlanning": 18,
+   "triggerExecution": 211,
+   "walCommit": 25
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 17
+    },
+    "endOffset": {
+     "logOffset": 18
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 5294.117647058823,
+    "processedRowsPerSecond": 6824.644549763033
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:39.668Z",
+  "batchId": 19,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 6792.452830188679,
+  "processedRowsPerSecond": 5198.5559566787,
+  "durationMs": {
+   "addBatch": 185,
+   "commitOffsets": 22,
+   "getBatch": 4,
+   "latestOffset": 24,
+   "queryPlanning": 21,
+   "triggerExecution": 277,
+   "walCommit": 18
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 18
+    },
+    "endOffset": {
+     "logOffset": 19
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 6792.452830188679,
+    "processedRowsPerSecond": 5198.5559566787
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:39.945Z",
+  "batchId": 20,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 5198.5559566787,
+  "processedRowsPerSecond": 6315.78947368421,
+  "durationMs": {
+   "addBatch": 130,
+   "commitOffsets": 22,
+   "getBatch": 4,
+   "latestOffset": 26,
+   "queryPlanning": 21,
+   "triggerExecution": 228,
+   "walCommit": 24
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 19
+    },
+    "endOffset": {
+     "logOffset": 20
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 5198.5559566787,
+    "processedRowsPerSecond": 6315.78947368421
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:40.173Z",
+  "batchId": 21,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 6315.78947368421,
+  "processedRowsPerSecond": 4721.311475409836,
+  "durationMs": {
+   "addBatch": 192,
+   "commitOffsets": 27,
+   "getBatch": 10,
+   "latestOffset": 28,
+   "queryPlanning": 25,
+   "triggerExecution": 305,
+   "walCommit": 23
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 20
+    },
+    "endOffset": {
+     "logOffset": 21
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 6315.78947368421,
+    "processedRowsPerSecond": 4721.311475409836
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:40.478Z",
+  "batchId": 22,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4721.311475409836,
+  "processedRowsPerSecond": 6343.612334801762,
+  "durationMs": {
+   "addBatch": 124,
+   "commitOffsets": 16,
+   "getBatch": 3,
+   "latestOffset": 26,
+   "queryPlanning": 27,
+   "triggerExecution": 227,
+   "walCommit": 28
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 21
+    },
+    "endOffset": {
+     "logOffset": 22
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4721.311475409836,
+    "processedRowsPerSecond": 6343.612334801762
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:40.706Z",
+  "batchId": 23,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 6315.78947368421,
+  "processedRowsPerSecond": 4458.204334365325,
+  "durationMs": {
+   "addBatch": 225,
+   "commitOffsets": 20,
+   "getBatch": 4,
+   "latestOffset": 18,
+   "queryPlanning": 32,
+   "triggerExecution": 323,
+   "walCommit": 24
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 22
+    },
+    "endOffset": {
+     "logOffset": 23
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 6315.78947368421,
+    "processedRowsPerSecond": 4458.204334365325
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:41.030Z",
+  "batchId": 24,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4444.444444444444,
+  "processedRowsPerSecond": 7093.5960591133,
+  "durationMs": {
+   "addBatch": 112,
+   "commitOffsets": 21,
+   "getBatch": 5,
+   "latestOffset": 21,
+   "queryPlanning": 23,
+   "triggerExecution": 203,
+   "walCommit": 20
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 23
+    },
+    "endOffset": {
+     "logOffset": 24
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4444.444444444444,
+    "processedRowsPerSecond": 7093.5960591133
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:41.233Z",
+  "batchId": 25,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 7093.5960591133,
+  "processedRowsPerSecond": 4848.484848484849,
+  "durationMs": {
+   "addBatch": 164,
+   "commitOffsets": 23,
+   "getBatch": 12,
+   "latestOffset": 21,
+   "queryPlanning": 47,
+   "triggerExecution": 297,
+   "walCommit": 29
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 24
+    },
+    "endOffset": {
+     "logOffset": 25
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 7093.5960591133,
+    "processedRowsPerSecond": 4848.484848484849
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:41.530Z",
+  "batchId": 26,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4848.484848484849,
+  "processedRowsPerSecond": 6288.209606986899,
+  "durationMs": {
+   "addBatch": 147,
+   "commitOffsets": 22,
+   "getBatch": 5,
+   "latestOffset": 17,
+   "queryPlanning": 21,
+   "triggerExecution": 229,
+   "walCommit": 17
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 25
+    },
+    "endOffset": {
+     "logOffset": 26
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4848.484848484849,
+    "processedRowsPerSecond": 6288.209606986899
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:41.759Z",
+  "batchId": 27,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 6288.209606986899,
+  "processedRowsPerSecond": 6206.896551724138,
+  "durationMs": {
+   "addBatch": 145,
+   "commitOffsets": 18,
+   "getBatch": 8,
+   "latestOffset": 16,
+   "queryPlanning": 17,
+   "triggerExecution": 232,
+   "walCommit": 26
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 26
+    },
+    "endOffset": {
+     "logOffset": 27
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 6288.209606986899,
+    "processedRowsPerSecond": 6206.896551724138
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:41.991Z",
+  "batchId": 28,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 6206.896551724138,
+  "processedRowsPerSecond": 7346.938775510203,
+  "durationMs": {
+   "addBatch": 116,
+   "commitOffsets": 18,
+   "getBatch": 4,
+   "latestOffset": 21,
+   "queryPlanning": 20,
+   "triggerExecution": 196,
+   "walCommit": 17
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 27
+    },
+    "endOffset": {
+     "logOffset": 28
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 6206.896551724138,
+    "processedRowsPerSecond": 7346.938775510203
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "c3b2a267-2c7f-48a2-a94a-2033d32db8a3",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:34:42.188Z",
+  "batchId": 29,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 7309.644670050761,
+  "processedRowsPerSecond": 5413.533834586466,
+  "durationMs": {
+   "addBatch": 144,
+   "commitOffsets": 22,
+   "getBatch": 3,
+   "latestOffset": 33,
+   "queryPlanning": 39,
+   "triggerExecution": 266,
+   "walCommit": 24
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 28
+    },
+    "endOffset": {
+     "logOffset": 29
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 7309.644670050761,
+    "processedRowsPerSecond": 5413.533834586466
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ }
+]

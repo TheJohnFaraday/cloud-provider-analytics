@@ -1,0 +1,13 @@
+-- Q2: Top-5 servicios por costo acumulado en los últimos 14 días para una organización
+-- backend: cassandra
+-- latency_ms: 0.7
+SELECT rank, service, cost_window_usd, days_with_usage FROM cloud_analytics.top_services_by_org_14d WHERE org_id = 'org_53lc58dr' AND as_of_date = '2025-08-31' LIMIT 5;
+
+rank | service   | cost_window_usd | days_with_usage
+-----+-----------+-----------------+----------------
+1    | genai     | 256.4155        | 11             
+2    | analytics | 249.3888        | 13             
+3    | compute   | 228.4977        | 12             
+4    | database  | 170.7853        | 14             
+5    | storage   | 31.3494         | 11             
+(5 rows)

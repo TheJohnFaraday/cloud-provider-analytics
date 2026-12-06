@@ -1,0 +1,11 @@
+-- Q4b: Revenue mensual de la plataforma, normalizado a USD
+-- backend: cassandra
+-- latency_ms: 0.5
+SELECT month, subtotal_usd, credits_usd, taxes_usd, revenue_usd, orgs, invoices FROM cloud_analytics.revenue_by_month WHERE scope = 'all';
+
+month   | subtotal_usd | credits_usd | taxes_usd   | revenue_usd | orgs | invoices
+--------+--------------+-------------+-------------+-------------+------+---------
+2025-08 | 50,929.0400  | 735.3200    | 10,695.1200 | 60,888.8400 | 80   | 80      
+2025-07 | 46,393.1800  | 478.0000    | 9,742.6200  | 55,657.8000 | 80   | 80      
+2025-06 | 56,097.6500  | 430.1600    | 11,780.4800 | 67,447.9700 | 80   | 80      
+(3 rows)

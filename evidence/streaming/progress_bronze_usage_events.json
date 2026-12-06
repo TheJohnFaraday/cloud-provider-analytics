@@ -1,0 +1,1950 @@
+[
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:33.400Z",
+  "batchId": 0,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 1358.4905660377358,
+  "durationMs": {
+   "addBatch": 920,
+   "commitOffsets": 16,
+   "getBatch": 20,
+   "latestOffset": 15,
+   "queryPlanning": 61,
+   "triggerExecution": 1060,
+   "walCommit": 22
+  },
+  "eventTime": {
+   "avg": "2025-08-01T14:56:34.416Z",
+   "max": "2025-08-31T23:51:00.000Z",
+   "min": "2025-07-03T00:08:00.000Z",
+   "watermark": "1970-01-01T00:00:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 1440,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 81,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 1,
+    "commitTimeMs": 178,
+    "memoryUsedBytes": 282560,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 0,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 281408
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": null,
+    "endOffset": {
+     "logOffset": 0
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 1358.4905660377358
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:34.461Z",
+  "batchId": 1,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 1357.2101790763431,
+  "processedRowsPerSecond": 2130.1775147928993,
+  "durationMs": {
+   "addBatch": 575,
+   "commitOffsets": 20,
+   "getBatch": 4,
+   "latestOffset": 14,
+   "queryPlanning": 43,
+   "triggerExecution": 676,
+   "walCommit": 16
+  },
+  "eventTime": {
+   "avg": "2025-08-01T23:32:55.708Z",
+   "max": "2025-08-31T23:56:00.000Z",
+   "min": "2025-07-03T01:42:00.000Z",
+   "watermark": "2025-07-01T23:51:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 2880,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 66,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 202,
+    "memoryUsedBytes": 618560,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 8,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 555776
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 0
+    },
+    "endOffset": {
+     "logOffset": 1
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 1357.2101790763431,
+    "processedRowsPerSecond": 2130.1775147928993
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:35.138Z",
+  "batchId": 2,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2127.031019202363,
+  "processedRowsPerSecond": 1628.9592760180994,
+  "durationMs": {
+   "addBatch": 782,
+   "commitOffsets": 24,
+   "getBatch": 3,
+   "latestOffset": 22,
+   "queryPlanning": 30,
+   "triggerExecution": 884,
+   "walCommit": 22
+  },
+  "eventTime": {
+   "avg": "2025-08-01T17:40:59.541Z",
+   "max": "2025-08-31T21:34:00.000Z",
+   "min": "2025-07-03T03:56:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 4320,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 66,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 165,
+    "memoryUsedBytes": 1263360,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 16,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 815424
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 1
+    },
+    "endOffset": {
+     "logOffset": 2
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2127.031019202363,
+    "processedRowsPerSecond": 1628.9592760180994
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:36.023Z",
+  "batchId": 3,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 1627.1186440677966,
+  "processedRowsPerSecond": 1855.6701030927834,
+  "durationMs": {
+   "addBatch": 680,
+   "commitOffsets": 24,
+   "getBatch": 4,
+   "latestOffset": 18,
+   "queryPlanning": 23,
+   "triggerExecution": 776,
+   "walCommit": 27
+  },
+  "eventTime": {
+   "avg": "2025-08-01T12:13:10.750Z",
+   "max": "2025-08-31T23:48:00.000Z",
+   "min": "2025-07-03T00:02:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 5760,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 54,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 129,
+    "memoryUsedBytes": 1224160,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 24,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 1047360
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 2
+    },
+    "endOffset": {
+     "logOffset": 3
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 1627.1186440677966,
+    "processedRowsPerSecond": 1855.6701030927834
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:36.800Z",
+  "batchId": 4,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 1853.2818532818533,
+  "processedRowsPerSecond": 2191.780821917808,
+  "durationMs": {
+   "addBatch": 543,
+   "commitOffsets": 24,
+   "getBatch": 9,
+   "latestOffset": 27,
+   "queryPlanning": 24,
+   "triggerExecution": 657,
+   "walCommit": 29
+  },
+  "eventTime": {
+   "avg": "2025-08-02T14:24:35.333Z",
+   "max": "2025-08-31T23:51:00.000Z",
+   "min": "2025-07-03T00:11:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 7200,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 47,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 138,
+    "memoryUsedBytes": 2342304,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 32,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 1370560
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 3
+    },
+    "endOffset": {
+     "logOffset": 4
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 1853.2818532818533,
+    "processedRowsPerSecond": 2191.780821917808
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:37.457Z",
+  "batchId": 5,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2191.780821917808,
+  "processedRowsPerSecond": 2424.2424242424245,
+  "durationMs": {
+   "addBatch": 494,
+   "commitOffsets": 26,
+   "getBatch": 6,
+   "latestOffset": 25,
+   "queryPlanning": 18,
+   "triggerExecution": 594,
+   "walCommit": 24
+  },
+  "eventTime": {
+   "avg": "2025-08-03T00:40:12.666Z",
+   "max": "2025-08-31T23:35:00.000Z",
+   "min": "2025-07-03T00:29:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 8640,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 72,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 168,
+    "memoryUsedBytes": 1908576,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 40,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 1594048
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 4
+    },
+    "endOffset": {
+     "logOffset": 5
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2191.780821917808,
+    "processedRowsPerSecond": 2424.2424242424245
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:38.051Z",
+  "batchId": 6,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2424.2424242424245,
+  "processedRowsPerSecond": 2594.5945945945946,
+  "durationMs": {
+   "addBatch": 475,
+   "commitOffsets": 17,
+   "getBatch": 3,
+   "latestOffset": 20,
+   "queryPlanning": 18,
+   "triggerExecution": 554,
+   "walCommit": 21
+  },
+  "eventTime": {
+   "avg": "2025-08-02T05:03:34.374Z",
+   "max": "2025-08-31T23:15:00.000Z",
+   "min": "2025-07-03T00:52:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 10080,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 51,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 130,
+    "memoryUsedBytes": 2183200,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 48,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 1870336
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 5
+    },
+    "endOffset": {
+     "logOffset": 6
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2424.2424242424245,
+    "processedRowsPerSecond": 2594.5945945945946
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:38.606Z",
+  "batchId": 7,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2594.5945945945946,
+  "processedRowsPerSecond": 2920.8924949290063,
+  "durationMs": {
+   "addBatch": 421,
+   "commitOffsets": 13,
+   "getBatch": 3,
+   "latestOffset": 21,
+   "queryPlanning": 18,
+   "triggerExecution": 493,
+   "walCommit": 15
+  },
+  "eventTime": {
+   "avg": "2025-08-01T21:45:47.666Z",
+   "max": "2025-08-31T23:20:00.000Z",
+   "min": "2025-07-03T01:15:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 11520,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 55,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 127,
+    "memoryUsedBytes": 2502144,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 56,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 2101888
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 6
+    },
+    "endOffset": {
+     "logOffset": 7
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2594.5945945945946,
+    "processedRowsPerSecond": 2920.8924949290063
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:39.099Z",
+  "batchId": 8,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2920.8924949290063,
+  "processedRowsPerSecond": 3006.2630480167018,
+  "durationMs": {
+   "addBatch": 405,
+   "commitOffsets": 15,
+   "getBatch": 3,
+   "latestOffset": 19,
+   "queryPlanning": 18,
+   "triggerExecution": 479,
+   "walCommit": 18
+  },
+  "eventTime": {
+   "avg": "2025-08-01T23:35:51.166Z",
+   "max": "2025-08-31T23:44:00.000Z",
+   "min": "2025-07-03T00:35:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 12960,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 50,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 129,
+    "memoryUsedBytes": 4489376,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 64,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 2386944
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 7
+    },
+    "endOffset": {
+     "logOffset": 8
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2920.8924949290063,
+    "processedRowsPerSecond": 3006.2630480167018
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:39.578Z",
+  "batchId": 9,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3006.2630480167018,
+  "processedRowsPerSecond": 2666.6666666666665,
+  "durationMs": {
+   "addBatch": 435,
+   "commitOffsets": 18,
+   "getBatch": 4,
+   "latestOffset": 34,
+   "queryPlanning": 26,
+   "triggerExecution": 540,
+   "walCommit": 23
+  },
+  "eventTime": {
+   "avg": "2025-08-01T21:43:28.291Z",
+   "max": "2025-08-31T23:33:00.000Z",
+   "min": "2025-07-03T00:48:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 14400,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 50,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 131,
+    "memoryUsedBytes": 3191648,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 72,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 2605824
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 8
+    },
+    "endOffset": {
+     "logOffset": 9
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3006.2630480167018,
+    "processedRowsPerSecond": 2666.6666666666665
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:40.118Z",
+  "batchId": 10,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2666.6666666666665,
+  "processedRowsPerSecond": 2868.5258964143427,
+  "durationMs": {
+   "addBatch": 418,
+   "commitOffsets": 26,
+   "getBatch": 5,
+   "latestOffset": 17,
+   "queryPlanning": 19,
+   "triggerExecution": 502,
+   "walCommit": 17
+  },
+  "eventTime": {
+   "avg": "2025-08-01T19:13:34.416Z",
+   "max": "2025-08-31T23:46:00.000Z",
+   "min": "2025-07-03T01:17:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 15840,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 61,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 137,
+    "memoryUsedBytes": 3469376,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 80,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 2869824
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 9
+    },
+    "endOffset": {
+     "logOffset": 10
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2666.6666666666665,
+    "processedRowsPerSecond": 2868.5258964143427
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:40.621Z",
+  "batchId": 11,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2862.8230616302185,
+  "processedRowsPerSecond": 3478.2608695652175,
+  "durationMs": {
+   "addBatch": 326,
+   "commitOffsets": 22,
+   "getBatch": 5,
+   "latestOffset": 21,
+   "queryPlanning": 21,
+   "triggerExecution": 414,
+   "walCommit": 18
+  },
+  "eventTime": {
+   "avg": "2025-08-02T10:31:18.958Z",
+   "max": "2025-08-31T23:01:00.000Z",
+   "min": "2025-07-03T00:39:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 17280,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 51,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 146,
+    "memoryUsedBytes": 3748416,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 88,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 3102336
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 10
+    },
+    "endOffset": {
+     "logOffset": 11
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2862.8230616302185,
+    "processedRowsPerSecond": 3478.2608695652175
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:41.036Z",
+  "batchId": 12,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3469.879518072289,
+  "processedRowsPerSecond": 3012.5523012552303,
+  "durationMs": {
+   "addBatch": 388,
+   "commitOffsets": 22,
+   "getBatch": 4,
+   "latestOffset": 23,
+   "queryPlanning": 20,
+   "triggerExecution": 478,
+   "walCommit": 21
+  },
+  "eventTime": {
+   "avg": "2025-08-01T21:29:03.583Z",
+   "max": "2025-08-31T23:35:00.000Z",
+   "min": "2025-07-03T00:06:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 18720,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 44,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 121,
+    "memoryUsedBytes": 4077024,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 96,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 3382080
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 11
+    },
+    "endOffset": {
+     "logOffset": 12
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3469.879518072289,
+    "processedRowsPerSecond": 3012.5523012552303
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:41.514Z",
+  "batchId": 13,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3012.5523012552303,
+  "processedRowsPerSecond": 2993.762993762994,
+  "durationMs": {
+   "addBatch": 403,
+   "commitOffsets": 21,
+   "getBatch": 6,
+   "latestOffset": 17,
+   "queryPlanning": 16,
+   "triggerExecution": 481,
+   "walCommit": 17
+  },
+  "eventTime": {
+   "avg": "2025-08-01T23:04:36.374Z",
+   "max": "2025-08-31T23:18:00.000Z",
+   "min": "2025-07-03T01:09:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 20160,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 56,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 142,
+    "memoryUsedBytes": 4335136,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 104,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 3570816
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 12
+    },
+    "endOffset": {
+     "logOffset": 13
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3012.5523012552303,
+    "processedRowsPerSecond": 2993.762993762994
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:41.996Z",
+  "batchId": 14,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2987.5518672199173,
+  "processedRowsPerSecond": 3103.448275862069,
+  "durationMs": {
+   "addBatch": 371,
+   "commitOffsets": 21,
+   "getBatch": 3,
+   "latestOffset": 21,
+   "queryPlanning": 22,
+   "triggerExecution": 464,
+   "walCommit": 25
+  },
+  "eventTime": {
+   "avg": "2025-08-01T13:41:03.291Z",
+   "max": "2025-08-31T23:37:00.000Z",
+   "min": "2025-07-03T01:24:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 21600,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 46,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 137,
+    "memoryUsedBytes": 4543072,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 112,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 3775104
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 13
+    },
+    "endOffset": {
+     "logOffset": 14
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2987.5518672199173,
+    "processedRowsPerSecond": 3103.448275862069
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:42.460Z",
+  "batchId": 15,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3103.448275862069,
+  "processedRowsPerSecond": 2753.3460803059274,
+  "durationMs": {
+   "addBatch": 355,
+   "commitOffsets": 110,
+   "getBatch": 6,
+   "latestOffset": 16,
+   "queryPlanning": 20,
+   "triggerExecution": 523,
+   "walCommit": 15
+  },
+  "eventTime": {
+   "avg": "2025-08-01T14:54:24.249Z",
+   "max": "2025-08-31T22:54:00.000Z",
+   "min": "2025-07-03T00:05:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 23040,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 43,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 104,
+    "memoryUsedBytes": 5215552,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 120,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 3995648
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 14
+    },
+    "endOffset": {
+     "logOffset": 15
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3103.448275862069,
+    "processedRowsPerSecond": 2753.3460803059274
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:42.984Z",
+  "batchId": 16,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 2748.091603053435,
+  "processedRowsPerSecond": 3966.942148760331,
+  "durationMs": {
+   "addBatch": 278,
+   "commitOffsets": 10,
+   "getBatch": 4,
+   "latestOffset": 31,
+   "queryPlanning": 21,
+   "triggerExecution": 363,
+   "walCommit": 18
+  },
+  "eventTime": {
+   "avg": "2025-08-01T14:23:32.000Z",
+   "max": "2025-08-31T22:53:00.000Z",
+   "min": "2025-07-03T00:35:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 24480,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 45,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 113,
+    "memoryUsedBytes": 8440800,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 128,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 4912768
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 15
+    },
+    "endOffset": {
+     "logOffset": 16
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 2748.091603053435,
+    "processedRowsPerSecond": 3966.942148760331
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:43.347Z",
+  "batchId": 17,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3966.942148760331,
+  "processedRowsPerSecond": 3759.7911227154045,
+  "durationMs": {
+   "addBatch": 317,
+   "commitOffsets": 16,
+   "getBatch": 2,
+   "latestOffset": 11,
+   "queryPlanning": 17,
+   "triggerExecution": 383,
+   "walCommit": 20
+  },
+  "eventTime": {
+   "avg": "2025-08-02T09:06:12.416Z",
+   "max": "2025-08-31T23:44:00.000Z",
+   "min": "2025-07-03T00:59:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 25920,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 32,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 87,
+    "memoryUsedBytes": 6396064,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 136,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 5256448
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 16
+    },
+    "endOffset": {
+     "logOffset": 17
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3966.942148760331,
+    "processedRowsPerSecond": 3759.7911227154045
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:43.730Z",
+  "batchId": 18,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3759.7911227154045,
+  "processedRowsPerSecond": 3520.7823960880196,
+  "durationMs": {
+   "addBatch": 359,
+   "commitOffsets": 9,
+   "getBatch": 3,
+   "latestOffset": 11,
+   "queryPlanning": 16,
+   "triggerExecution": 409,
+   "walCommit": 10
+  },
+  "eventTime": {
+   "avg": "2025-08-01T00:30:12.249Z",
+   "max": "2025-08-31T23:15:00.000Z",
+   "min": "2025-07-03T00:48:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 27360,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 38,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 94,
+    "memoryUsedBytes": 6839392,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 144,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 5694016
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 17
+    },
+    "endOffset": {
+     "logOffset": 18
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3759.7911227154045,
+    "processedRowsPerSecond": 3520.7823960880196
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:44.140Z",
+  "batchId": 19,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3512.19512195122,
+  "processedRowsPerSecond": 3469.879518072289,
+  "durationMs": {
+   "addBatch": 361,
+   "commitOffsets": 12,
+   "getBatch": 2,
+   "latestOffset": 12,
+   "queryPlanning": 17,
+   "triggerExecution": 415,
+   "walCommit": 10
+  },
+  "eventTime": {
+   "avg": "2025-08-01T19:05:53.791Z",
+   "max": "2025-08-31T21:34:00.000Z",
+   "min": "2025-07-03T00:17:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 28800,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 29,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 93,
+    "memoryUsedBytes": 7338816,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 152,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 6038080
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 18
+    },
+    "endOffset": {
+     "logOffset": 19
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3512.19512195122,
+    "processedRowsPerSecond": 3469.879518072289
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:44.555Z",
+  "batchId": 20,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3469.879518072289,
+  "processedRowsPerSecond": 3520.7823960880196,
+  "durationMs": {
+   "addBatch": 319,
+   "commitOffsets": 19,
+   "getBatch": 5,
+   "latestOffset": 19,
+   "queryPlanning": 26,
+   "triggerExecution": 409,
+   "walCommit": 20
+  },
+  "eventTime": {
+   "avg": "2025-08-02T03:52:00.458Z",
+   "max": "2025-08-31T20:44:00.000Z",
+   "min": "2025-07-03T00:33:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 30240,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 50,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 115,
+    "memoryUsedBytes": 7683360,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 160,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 6289216
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 19
+    },
+    "endOffset": {
+     "logOffset": 20
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3469.879518072289,
+    "processedRowsPerSecond": 3520.7823960880196
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:44.964Z",
+  "batchId": 21,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3520.7823960880196,
+  "processedRowsPerSecond": 3520.7823960880196,
+  "durationMs": {
+   "addBatch": 322,
+   "commitOffsets": 27,
+   "getBatch": 3,
+   "latestOffset": 19,
+   "queryPlanning": 23,
+   "triggerExecution": 409,
+   "walCommit": 15
+  },
+  "eventTime": {
+   "avg": "2025-08-02T04:47:44.000Z",
+   "max": "2025-08-31T23:07:00.000Z",
+   "min": "2025-07-03T01:59:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 31680,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 42,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 102,
+    "memoryUsedBytes": 7944864,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 168,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 6477952
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 20
+    },
+    "endOffset": {
+     "logOffset": 21
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3520.7823960880196,
+    "processedRowsPerSecond": 3520.7823960880196
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:45.373Z",
+  "batchId": 22,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3520.7823960880196,
+  "processedRowsPerSecond": 4067.796610169492,
+  "durationMs": {
+   "addBatch": 277,
+   "commitOffsets": 18,
+   "getBatch": 3,
+   "latestOffset": 15,
+   "queryPlanning": 21,
+   "triggerExecution": 354,
+   "walCommit": 20
+  },
+  "eventTime": {
+   "avg": "2025-08-02T03:35:01.500Z",
+   "max": "2025-08-31T23:47:00.000Z",
+   "min": "2025-07-03T02:13:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 33120,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 40,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 111,
+    "memoryUsedBytes": 8118688,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 176,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 6666688
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 21
+    },
+    "endOffset": {
+     "logOffset": 22
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3520.7823960880196,
+    "processedRowsPerSecond": 4067.796610169492
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:45.728Z",
+  "batchId": 23,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4056.3380281690143,
+  "processedRowsPerSecond": 3478.2608695652175,
+  "durationMs": {
+   "addBatch": 342,
+   "commitOffsets": 18,
+   "getBatch": 3,
+   "latestOffset": 18,
+   "queryPlanning": 19,
+   "triggerExecution": 414,
+   "walCommit": 13
+  },
+  "eventTime": {
+   "avg": "2025-08-02T11:45:38.875Z",
+   "max": "2025-08-31T22:58:00.000Z",
+   "min": "2025-07-03T01:19:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 34560,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 40,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 118,
+    "memoryUsedBytes": 8489440,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 184,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 7134784
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 22
+    },
+    "endOffset": {
+     "logOffset": 23
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4056.3380281690143,
+    "processedRowsPerSecond": 3478.2608695652175
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:46.142Z",
+  "batchId": 24,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3478.2608695652175,
+  "processedRowsPerSecond": 3645.5696202531644,
+  "durationMs": {
+   "addBatch": 317,
+   "commitOffsets": 18,
+   "getBatch": 3,
+   "latestOffset": 15,
+   "queryPlanning": 23,
+   "triggerExecution": 395,
+   "walCommit": 17
+  },
+  "eventTime": {
+   "avg": "2025-08-02T10:05:10.875Z",
+   "max": "2025-08-31T23:50:00.000Z",
+   "min": "2025-07-03T00:17:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 36000,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 41,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 111,
+    "memoryUsedBytes": 8931552,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 192,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 7354624
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 23
+    },
+    "endOffset": {
+     "logOffset": 24
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3478.2608695652175,
+    "processedRowsPerSecond": 3645.5696202531644
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:46.538Z",
+  "batchId": 25,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3636.363636363636,
+  "processedRowsPerSecond": 4079.320113314448,
+  "durationMs": {
+   "addBatch": 290,
+   "commitOffsets": 10,
+   "getBatch": 5,
+   "latestOffset": 15,
+   "queryPlanning": 17,
+   "triggerExecution": 353,
+   "walCommit": 16
+  },
+  "eventTime": {
+   "avg": "2025-08-02T00:54:16.458Z",
+   "max": "2025-08-31T22:45:00.000Z",
+   "min": "2025-07-03T00:11:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 37440,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 49,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 6,
+    "commitTimeMs": 112,
+    "memoryUsedBytes": 9088992,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 200,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 7573312
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 24
+    },
+    "endOffset": {
+     "logOffset": 25
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3636.363636363636,
+    "processedRowsPerSecond": 4079.320113314448
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:46.891Z",
+  "batchId": 26,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 4079.320113314448,
+  "processedRowsPerSecond": 3750.0,
+  "durationMs": {
+   "addBatch": 308,
+   "commitOffsets": 18,
+   "getBatch": 5,
+   "latestOffset": 18,
+   "queryPlanning": 18,
+   "triggerExecution": 384,
+   "walCommit": 17
+  },
+  "eventTime": {
+   "avg": "2025-08-02T01:43:43.333Z",
+   "max": "2025-08-31T23:58:00.000Z",
+   "min": "2025-07-03T00:33:00.000Z",
+   "watermark": "2025-07-01T23:56:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 38880,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 36,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 95,
+    "memoryUsedBytes": 9401760,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 208,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 7700224
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 25
+    },
+    "endOffset": {
+     "logOffset": 26
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 4079.320113314448,
+    "processedRowsPerSecond": 3750.0
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:47.275Z",
+  "batchId": 27,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3750.0,
+  "processedRowsPerSecond": 3555.555555555555,
+  "durationMs": {
+   "addBatch": 311,
+   "commitOffsets": 25,
+   "getBatch": 3,
+   "latestOffset": 23,
+   "queryPlanning": 21,
+   "triggerExecution": 405,
+   "walCommit": 19
+  },
+  "eventTime": {
+   "avg": "2025-08-02T12:56:55.666Z",
+   "max": "2025-08-31T23:36:00.000Z",
+   "min": "2025-07-03T00:11:00.000Z",
+   "watermark": "2025-07-01T23:58:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 40320,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 41,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 108,
+    "memoryUsedBytes": 9627872,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 216,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 7982464
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 26
+    },
+    "endOffset": {
+     "logOffset": 27
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3750.0,
+    "processedRowsPerSecond": 3555.555555555555
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:47.680Z",
+  "batchId": 28,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3555.555555555555,
+  "processedRowsPerSecond": 3701.7994858611823,
+  "durationMs": {
+   "addBatch": 303,
+   "commitOffsets": 21,
+   "getBatch": 4,
+   "latestOffset": 16,
+   "queryPlanning": 24,
+   "triggerExecution": 389,
+   "walCommit": 19
+  },
+  "eventTime": {
+   "avg": "2025-08-01T09:36:20.416Z",
+   "max": "2025-08-31T21:04:00.000Z",
+   "min": "2025-07-03T05:07:00.000Z",
+   "watermark": "2025-07-01T23:58:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 41760,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 39,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 108,
+    "memoryUsedBytes": 9976992,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 224,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 8233024
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 27
+    },
+    "endOffset": {
+     "logOffset": 28
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3555.555555555555,
+    "processedRowsPerSecond": 3701.7994858611823
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "2ed6475d-244e-456d-8e1c-875f4829ad86",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:34:48.069Z",
+  "batchId": 29,
+  "numInputRows": 1440,
+  "inputRowsPerSecond": 3701.7994858611823,
+  "processedRowsPerSecond": 3618.0904522613064,
+  "durationMs": {
+   "addBatch": 322,
+   "commitOffsets": 16,
+   "getBatch": 2,
+   "latestOffset": 26,
+   "queryPlanning": 16,
+   "triggerExecution": 398,
+   "walCommit": 16
+  },
+  "eventTime": {
+   "avg": "2025-08-01T21:52:48.875Z",
+   "max": "2025-08-31T21:52:00.000Z",
+   "min": "2025-07-03T00:26:00.000Z",
+   "watermark": "2025-07-01T23:58:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "dedupeWithinWatermark",
+    "numRowsTotal": 43200,
+    "numRowsUpdated": 1440,
+    "allUpdatesTimeMs": 40,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 0,
+    "commitTimeMs": 114,
+    "memoryUsedBytes": 10155392,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 8,
+    "numStateStoreInstances": 8,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 232,
+     "loadedMapCacheMissCount": 0,
+     "numDroppedDuplicateRows": 0,
+     "stateOnCurrentVersionSizeBytes": 8359360
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 28
+    },
+    "endOffset": {
+     "logOffset": 29
+    },
+    "latestOffset": null,
+    "numInputRows": 1440,
+    "inputRowsPerSecond": 3701.7994858611823,
+    "processedRowsPerSecond": 3618.0904522613064
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ }
+]

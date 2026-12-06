@@ -1,0 +1,20 @@
+-- X2: Extra speed layer: uso horario near real-time (streaming foreachBatch)
+-- backend: cassandra
+-- latency_ms: 0.5
+SELECT window_start, service, events, cost_usd, requests FROM cloud_analytics.org_service_usage_hourly WHERE org_id = 'org_53lc58dr' AND usage_date = '2025-08-31' LIMIT 12;
+
+window_start        | service   | events | cost_usd | requests
+--------------------+-----------+--------+----------+---------
+2025-08-31 23:00:00 | database  | 1      | 0.9156   | null    
+2025-08-31 21:00:00 | compute   | 1      | 0.0159   | null    
+2025-08-31 20:00:00 | analytics | 1      | 0.0000   | null    
+2025-08-31 20:00:00 | compute   | 1      | 0.0873   | null    
+2025-08-31 19:00:00 | genai     | 1      | 1.7059   | null    
+2025-08-31 17:00:00 | genai     | 1      | 0.0000   | null    
+2025-08-31 14:00:00 | compute   | 1      | 0.0014   | null    
+2025-08-31 14:00:00 | storage   | 1      | 0.5196   | null    
+2025-08-31 13:00:00 | compute   | 1      | 0.3907   | null    
+2025-08-31 12:00:00 | analytics | 1      | 8.4086   | 112.0000
+2025-08-31 12:00:00 | genai     | 1      | 13.4373  | 112.0000
+2025-08-31 12:00:00 | storage   | 1      | 0.2025   | null    
+(12 rows)

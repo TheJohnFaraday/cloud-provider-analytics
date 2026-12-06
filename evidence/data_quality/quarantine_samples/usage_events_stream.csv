@@ -1,0 +1,1 @@
+event_id,event_ts_raw,org_id,resource_id,service,region,metric,value,unit,cost_usd_increment,schema_version,carbon_kg,genai_tokens,source_file,_cast_errors,event_ts,event_date,ingest_ts,dq_failed_rules

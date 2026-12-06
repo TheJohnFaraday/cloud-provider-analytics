@@ -1,0 +1,39 @@
+[
+ {
+  "id": "3eee5b63-6922-4306-be14-2819ec9b2642",
+  "runId": "dc0a14ec-c023-4a3e-a7ef-a7da4125e12e",
+  "name": "bronze_usage_events",
+  "timestamp": "2026-12-06T15:36:53.857Z",
+  "batchId": 30,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "latestOffset": 1,
+   "triggerExecution": 22
+  },
+  "eventTime": {
+   "watermark": "2025-07-01T23:58:00.000Z"
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 29
+    },
+    "endOffset": {
+     "logOffset": 29
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/bronze/usage_events]",
+   "numOutputRows": -1
+  }
+ }
+]

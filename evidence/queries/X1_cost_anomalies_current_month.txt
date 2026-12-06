@@ -1,0 +1,35 @@
+-- X1: Extra FinOps: anomalías de costo detectadas en el mes
+-- backend: cassandra
+-- latency_ms: 0.9
+SELECT usage_date, org_id, service, daily_cost_usd, expected_cost_usd, anomaly_score FROM cloud_analytics.cost_anomalies_by_month WHERE usage_month = '2025-08';
+
+usage_date | org_id       | service    | daily_cost_usd | expected_cost_usd | anomaly_score
+-----------+--------------+------------+----------------+-------------------+--------------
+2025-08-31 | org_c11ertj5 | compute    | 170.7746       | 12.5975           | 3.9307       
+2025-08-27 | org_c11ertj5 | storage    | 50.5291        | 3.7350            | 3.4151       
+2025-08-27 | org_i7p5tb94 | storage    | 57.9049        | 4.0374            | 3.7904       
+2025-08-26 | org_5935a0l7 | networking | 27.9664        | 2.1219            | 3.7823       
+2025-08-26 | org_kdgigatj | database   | 133.8056       | 10.3860           | 3.7254       
+2025-08-25 | org_pht0hl9x | analytics  | 257.0420       | 14.1182           | 3.8171       
+2025-08-24 | org_rixa11dp | genai      | 340.5259       | 22.3606           | 4.1437       
+2025-08-23 | org_1t2tala7 | compute    | 257.3640       | 17.4044           | 3.3813       
+2025-08-23 | org_9t84azyt | database   | 147.5435       | 13.3660           | 3.1737       
+2025-08-23 | org_teiyzcot | compute    | 224.1130       | 12.5647           | 4.8001       
+2025-08-23 | org_x7eedtjv | compute    | 211.2481       | 10.7539           | 4.4630       
+2025-08-22 | org_pseimvih | analytics  | 23.1664        | 1.2346            | 3.1163       
+2025-08-20 | org_ujv6oh9s | storage    | 71.9992        | 3.1937            | 3.9844       
+2025-08-17 | org_chj755nf | compute    | 222.4364       | 21.2062           | 3.4617       
+2025-08-14 | org_253j2d54 | analytics  | 176.9425       | 9.0665            | 4.4768       
+2025-08-14 | org_fel6246h | compute    | 175.9686       | 10.0695           | 3.4661       
+2025-08-12 | org_41ibljh7 | networking | 19.3869        | 1.1501            | 4.1686       
+2025-08-10 | org_5935a0l7 | compute    | 200.4531       | 18.5952           | 3.5568       
+2025-08-10 | org_9mx2x18h | database   | 147.3464       | 8.0191            | 3.4530       
+2025-08-10 | org_cwi64ciy | compute    | 232.9260       | 19.5857           | 5.4506       
+2025-08-09 | org_chj755nf | compute    | 204.7546       | 21.2213           | 3.3308       
+2025-08-07 | org_0lzjjege | storage    | 52.9431        | 3.4740            | 3.6462       
+2025-08-07 | org_5lxo6qji | compute    | 195.9243       | 18.1440           | 3.6692       
+2025-08-07 | org_okep7y6w | compute    | 191.8968       | 10.8326           | 5.8290       
+2025-08-05 | org_cvs4f8cg | genai      | 222.5863       | 18.2897           | 3.8751       
+2025-08-05 | org_g8sbi4q2 | database   | 142.9470       | 9.5873            | 4.0465       
+2025-08-03 | org_jxepq85j | storage    | 50.4333        | 2.5226            | 4.1134       
+(27 rows)

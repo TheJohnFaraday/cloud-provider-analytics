@@ -1,0 +1,36 @@
+[
+ {
+  "id": "ca2fd7d4-60b4-4e14-8452-02731124ee17",
+  "runId": "f44bd848-1df1-4d08-bd8e-afbefef9e13a",
+  "name": "quarantine_usage_events",
+  "timestamp": "2026-12-06T15:36:53.855Z",
+  "batchId": 30,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "latestOffset": 1,
+   "triggerExecution": 24
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/app/data/landing/usage_events_stream]",
+    "startOffset": {
+     "logOffset": 29
+    },
+    "endOffset": {
+     "logOffset": 29
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "FileSink[/app/data/lake/quarantine/usage_events_stream]",
+   "numOutputRows": -1
+  }
+ }
+]

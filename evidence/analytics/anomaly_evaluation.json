@@ -1,0 +1,229 @@
+{
+  "chosen_method": "mad",
+  "thresholds": {
+    "mad": 3.0,
+    "zscore": 3.0,
+    "percentile": 0.99
+  },
+  "evaluation": "controlled injection on real daily series (x3-x10); precision excludes days already flagged on the untouched data, precision_conservative counts them as false positives",
+  "threshold_rule": "max recall with real_alert_rate <= alert_budget",
+  "alert_budget": 0.005,
+  "recommended_mad_threshold": 3.0,
+  "injected_spikes": 200,
+  "injection_seed": 7,
+  "methods": {
+    "mad": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 140,
+      "tn": 10850,
+      "precision": 1.0,
+      "recall": 0.3,
+      "f1": 0.4615,
+      "precision_conservative": 0.598
+    },
+    "zscore": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 198,
+      "tn": 10850,
+      "precision": 1.0,
+      "recall": 0.01,
+      "f1": 0.0198,
+      "precision_conservative": 0.5
+    },
+    "percentile": {
+      "tp": 75,
+      "fp": 0,
+      "fn": 125,
+      "tn": 10850,
+      "precision": 1.0,
+      "recall": 0.375,
+      "f1": 0.5455,
+      "precision_conservative": 0.4583
+    }
+  },
+  "recall_by_multiplier": {
+    "x3-x5": {
+      "injected": 68,
+      "detected": 7,
+      "recall": 0.1029
+    },
+    "x5-x7": {
+      "injected": 54,
+      "detected": 15,
+      "recall": 0.2778
+    },
+    "x7-x10": {
+      "injected": 78,
+      "detected": 38,
+      "recall": 0.4872
+    }
+  },
+  "mad_threshold_sweep": {
+    "2.5": {
+      "tp": 92,
+      "fp": 1,
+      "fn": 108,
+      "tn": 10849,
+      "precision": 0.9892,
+      "recall": 0.46,
+      "f1": 0.628,
+      "precision_conservative": 0.5962,
+      "real_days_flagged": 64,
+      "real_alert_rate": 0.00579
+    },
+    "3.0": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 140,
+      "tn": 10850,
+      "precision": 1.0,
+      "recall": 0.3,
+      "f1": 0.4615,
+      "precision_conservative": 0.598,
+      "real_days_flagged": 43,
+      "real_alert_rate": 0.00389
+    },
+    "3.5": {
+      "tp": 35,
+      "fp": 0,
+      "fn": 165,
+      "tn": 10850,
+      "precision": 1.0,
+      "recall": 0.175,
+      "f1": 0.2979,
+      "precision_conservative": 0.5738,
+      "real_days_flagged": 29,
+      "real_alert_rate": 0.00262
+    },
+    "4.0": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 187,
+      "tn": 10850,
+      "precision": 1.0,
+      "recall": 0.065,
+      "f1": 0.1221,
+      "precision_conservative": 0.4643,
+      "real_days_flagged": 17,
+      "real_alert_rate": 0.00154
+    },
+    "5.0": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 197,
+      "tn": 10850,
+      "precision": 1.0,
+      "recall": 0.015,
+      "f1": 0.0296,
+      "precision_conservative": 0.375,
+      "real_days_flagged": 5,
+      "real_alert_rate": 0.00045
+    },
+    "7.0": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 200,
+      "tn": 10850,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_conservative": 0.0,
+      "real_days_flagged": 0,
+      "real_alert_rate": 0.0
+    }
+  },
+  "real_data": {
+    "series_days_scored": 11050,
+    "series": 262,
+    "median_series_cv": 0.6363,
+    "flagged_by_method": {
+      "mad": 43,
+      "zscore": 2,
+      "percentile": 151
+    },
+    "top_anomalies": [
+      {
+        "org_id": "org_ujv6oh9s",
+        "service": "database",
+        "usage_date": "2025-07-19",
+        "daily_cost_usd": 142.77,
+        "expected_cost_usd": 6.44,
+        "anomaly_score": 5.96
+      },
+      {
+        "org_id": "org_w3zp08j3",
+        "service": "networking",
+        "usage_date": "2025-07-16",
+        "daily_cost_usd": 26.42,
+        "expected_cost_usd": 1.87,
+        "anomaly_score": 5.8492
+      },
+      {
+        "org_id": "org_okep7y6w",
+        "service": "compute",
+        "usage_date": "2025-08-07",
+        "daily_cost_usd": 191.9,
+        "expected_cost_usd": 10.83,
+        "anomaly_score": 5.829
+      },
+      {
+        "org_id": "org_d14ve92m",
+        "service": "analytics",
+        "usage_date": "2025-07-20",
+        "daily_cost_usd": 181.8,
+        "expected_cost_usd": 10.18,
+        "anomaly_score": 5.7409
+      },
+      {
+        "org_id": "org_cwi64ciy",
+        "service": "compute",
+        "usage_date": "2025-08-10",
+        "daily_cost_usd": 232.93,
+        "expected_cost_usd": 19.59,
+        "anomaly_score": 5.4506
+      },
+      {
+        "org_id": "org_pnsm43d8",
+        "service": "storage",
+        "usage_date": "2025-07-17",
+        "daily_cost_usd": 56.67,
+        "expected_cost_usd": 2.38,
+        "anomaly_score": 4.9461
+      },
+      {
+        "org_id": "org_teiyzcot",
+        "service": "compute",
+        "usage_date": "2025-08-23",
+        "daily_cost_usd": 224.11,
+        "expected_cost_usd": 12.56,
+        "anomaly_score": 4.8001
+      },
+      {
+        "org_id": "org_dbdw2pcn",
+        "service": "database",
+        "usage_date": "2025-07-18",
+        "daily_cost_usd": 107.68,
+        "expected_cost_usd": 9.13,
+        "anomaly_score": 4.6427
+      },
+      {
+        "org_id": "org_874frhoc",
+        "service": "networking",
+        "usage_date": "2025-07-17",
+        "daily_cost_usd": 27.65,
+        "expected_cost_usd": 1.63,
+        "anomaly_score": 4.5129
+      },
+      {
+        "org_id": "org_253j2d54",
+        "service": "analytics",
+        "usage_date": "2025-08-14",
+        "daily_cost_usd": 176.94,
+        "expected_cost_usd": 9.07,
+        "anomaly_score": 4.4768
+      }
+    ]
+  }
+}

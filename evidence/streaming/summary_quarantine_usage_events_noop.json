@@ -1,0 +1,7 @@
+{
+ "micro_batches": 0,
+ "input_rows": 0,
+ "rows_dropped_by_watermark": 0,
+ "state_rows_last": 0,
+ "last_watermark": null
+}

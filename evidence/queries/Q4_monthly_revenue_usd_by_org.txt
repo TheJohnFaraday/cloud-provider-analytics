@@ -1,0 +1,11 @@
+-- Q4: Revenue mensual con créditos e impuestos aplicados, normalizado a USD (por organización)
+-- backend: cassandra
+-- latency_ms: 0.5
+SELECT month, currency, fx_rate_to_usd, subtotal_usd, credits_usd, taxes_usd, revenue_usd, usage_cost_usd FROM cloud_analytics.revenue_by_org_month WHERE org_id = 'org_53lc58dr';
+
+month   | currency | fx_rate_to_usd | subtotal_usd | credits_usd | taxes_usd | revenue_usd | usage_cost_usd
+--------+----------+----------------+--------------+-------------+-----------+-------------+---------------
+2025-08 | USD      | 1.0000         | 217.5800     | 0.0000      | 45.6900   | 263.2700    | 2,055.9100    
+2025-07 | USD      | 1.0000         | 482.0400     | 0.0000      | 101.2300  | 583.2700    | 2,129.1400    
+2025-06 | EUR      | 1.1103         | 1,160.5800   | 0.0000      | 243.7200  | 1,404.3000  | null          
+(3 rows)

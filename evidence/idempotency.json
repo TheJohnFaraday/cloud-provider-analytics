@@ -1,0 +1,162 @@
+{
+  "checked_at": "2026-12-06T15:37:14+00:00",
+  "verdict": {
+    "lake_counts_equal": true,
+    "cassandra_counts_equal": true,
+    "no_duplicate_keys_after": true,
+    "stream_rerun_input_rows": 0,
+    "bronze_snapshot_tables": 7,
+    "idempotent": true
+  },
+  "lake_rows": {
+    "bronze/billing_monthly": {
+      "before": 240,
+      "after": 240
+    },
+    "bronze/customers_orgs": {
+      "before": 80,
+      "after": 80
+    },
+    "bronze/marketing_touches": {
+      "before": 1500,
+      "after": 1500
+    },
+    "bronze/nps_surveys": {
+      "before": 92,
+      "after": 92
+    },
+    "bronze/resources": {
+      "before": 400,
+      "after": 400
+    },
+    "bronze/support_tickets": {
+      "before": 1000,
+      "after": 1000
+    },
+    "bronze/usage_events": {
+      "before": 43200,
+      "after": 43200
+    },
+    "bronze/users": {
+      "before": 800,
+      "after": 800
+    },
+    "gold/anomaly_model_metrics": {
+      "before": 3,
+      "after": 3
+    },
+    "gold/cost_anomaly_mart": {
+      "before": 11050,
+      "after": 11050
+    },
+    "gold/genai_tokens_by_org_date": {
+      "before": 1131,
+      "after": 1131
+    },
+    "gold/org_daily_usage_by_service": {
+      "before": 11050,
+      "after": 11050
+    },
+    "gold/revenue_by_month": {
+      "before": 3,
+      "after": 3
+    },
+    "gold/revenue_by_org_month": {
+      "before": 240,
+      "after": 240
+    },
+    "gold/tickets_by_org_date": {
+      "before": 984,
+      "after": 984
+    },
+    "gold/tickets_by_severity_date": {
+      "before": 364,
+      "after": 364
+    },
+    "gold/top_services_by_org_14d": {
+      "before": 15599,
+      "after": 15599
+    },
+    "silver/billing_monthly": {
+      "before": 240,
+      "after": 240
+    },
+    "silver/dim_orgs": {
+      "before": 80,
+      "after": 80
+    },
+    "silver/dim_resources": {
+      "before": 400,
+      "after": 400
+    },
+    "silver/dim_users": {
+      "before": 800,
+      "after": 800
+    },
+    "silver/marketing_touches": {
+      "before": 1500,
+      "after": 1500
+    },
+    "silver/nps_surveys": {
+      "before": 73,
+      "after": 73
+    },
+    "silver/support_tickets": {
+      "before": 1000,
+      "after": 1000
+    },
+    "silver/usage_events": {
+      "before": 40956,
+      "after": 40956
+    }
+  },
+  "cassandra_rows": {
+    "cost_anomalies_by_month": {
+      "before": 43,
+      "after": 43
+    },
+    "cost_anomaly_mart": {
+      "before": 11050,
+      "after": 11050
+    },
+    "genai_tokens_by_org_date": {
+      "before": 1131,
+      "after": 1131
+    },
+    "org_daily_usage_by_service": {
+      "before": 11050,
+      "after": 11050
+    },
+    "revenue_by_month": {
+      "before": 3,
+      "after": 3
+    },
+    "revenue_by_org_month": {
+      "before": 240,
+      "after": 240
+    },
+    "tickets_by_org_date": {
+      "before": 984,
+      "after": 984
+    },
+    "tickets_by_severity_date": {
+      "before": 364,
+      "after": 364
+    },
+    "top_services_by_org_14d": {
+      "before": 15599,
+      "after": 15599
+    }
+  },
+  "duplicate_keys_after": {
+    "silver/usage_events": 0,
+    "silver/dim_users": 0,
+    "silver/support_tickets": 0,
+    "silver/billing_monthly": 0,
+    "gold/org_daily_usage_by_service": 0,
+    "gold/revenue_by_org_month": 0,
+    "gold/tickets_by_org_date": 0,
+    "gold/genai_tokens_by_org_date": 0,
+    "gold/cost_anomaly_mart": 0
+  }
+}

@@ -1,0 +1,371 @@
+[
+  {
+    "table": "dim_orgs",
+    "rule": "org_id_not_null",
+    "action": "quarantine",
+    "description": "natural key present",
+    "failed": 0,
+    "checked": 80,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "dim_orgs",
+    "rule": "nps_in_range",
+    "action": "flag",
+    "description": "nps_score within [-100,100]; out of range is nulled",
+    "failed": 1,
+    "checked": 80,
+    "fail_rate": 0.0125
+  },
+  {
+    "table": "dim_orgs",
+    "rule": "plan_tier_known",
+    "action": "flag",
+    "description": "plan tier maps to the catalogue",
+    "failed": 0,
+    "checked": 80,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "dim_users",
+    "rule": "user_id_not_null",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 800,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "dim_users",
+    "rule": "org_id_exists",
+    "action": "quarantine",
+    "description": "user belongs to a known org",
+    "failed": 0,
+    "checked": 800,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "dim_resources",
+    "rule": "resource_id_not_null",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 400,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "dim_resources",
+    "rule": "service_known",
+    "action": "quarantine",
+    "description": "service maps to the catalogue",
+    "failed": 0,
+    "checked": 400,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "dim_resources",
+    "rule": "region_known",
+    "action": "flag",
+    "description": "region maps to the catalogue",
+    "failed": 0,
+    "checked": 400,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "usage_events",
+    "rule": "event_id_not_null",
+    "action": "quarantine",
+    "description": "natural key present",
+    "failed": 0,
+    "checked": 43200,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "usage_events",
+    "rule": "org_id_exists",
+    "action": "quarantine",
+    "description": "org_id found in dim_orgs (current)",
+    "failed": 0,
+    "checked": 43200,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "usage_events",
+    "rule": "service_known",
+    "action": "quarantine",
+    "description": "service normalized or derived from resource",
+    "failed": 0,
+    "checked": 43200,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "usage_events",
+    "rule": "value_parseable",
+    "action": "quarantine",
+    "description": "value castable to number",
+    "failed": 0,
+    "checked": 43200,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "usage_events",
+    "rule": "unit_not_null_when_value",
+    "action": "quarantine",
+    "description": "unit must be present whenever value exists",
+    "failed": 2038,
+    "checked": 43200,
+    "fail_rate": 0.04718
+  },
+  {
+    "table": "usage_events",
+    "rule": "cost_not_null",
+    "action": "quarantine",
+    "description": "cost_usd_increment present and numeric",
+    "failed": 0,
+    "checked": 43200,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "usage_events",
+    "rule": "cost_min_threshold",
+    "action": "quarantine",
+    "description": "cost_usd_increment >= -0.01; lower values are a negative-cost anomaly",
+    "failed": 211,
+    "checked": 43200,
+    "fail_rate": 0.00488
+  },
+  {
+    "table": "usage_events",
+    "rule": "schema_version_known",
+    "action": "quarantine",
+    "description": "schema_version in {1,2}",
+    "failed": 0,
+    "checked": 43200,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "usage_events",
+    "rule": "region_known",
+    "action": "flag",
+    "description": "region normalized or derived from resource",
+    "failed": 0,
+    "checked": 40956,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "usage_events",
+    "rule": "value_present",
+    "action": "flag",
+    "description": "measurement missing in source (null-like token); cost is still valid",
+    "failed": 873,
+    "checked": 40956,
+    "fail_rate": 0.02132
+  },
+  {
+    "table": "usage_events",
+    "rule": "small_negative_cost",
+    "action": "flag",
+    "description": "tolerated rounding adjustment in [-0.01, 0)",
+    "failed": 5,
+    "checked": 40956,
+    "fail_rate": 0.00012
+  },
+  {
+    "table": "support_tickets",
+    "rule": "ticket_id_not_null",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 1000,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "support_tickets",
+    "rule": "org_id_exists",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 1000,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "support_tickets",
+    "rule": "severity_known",
+    "action": "quarantine",
+    "description": "severity in low/medium/high/critical",
+    "failed": 0,
+    "checked": 1000,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "support_tickets",
+    "rule": "created_at_parseable",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 1000,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "support_tickets",
+    "rule": "resolved_after_created",
+    "action": "quarantine",
+    "description": "resolved_at >= created_at",
+    "failed": 0,
+    "checked": 1000,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "support_tickets",
+    "rule": "csat_in_range",
+    "action": "flag",
+    "description": "csat within [1,5]; out of range is nulled",
+    "failed": 40,
+    "checked": 1000,
+    "fail_rate": 0.04
+  },
+  {
+    "table": "support_tickets",
+    "rule": "sla_from_source",
+    "action": "flag",
+    "description": "sla_breached missing in source, recomputed from SLA policy",
+    "failed": 0,
+    "checked": 1000,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "billing_monthly",
+    "rule": "invoice_id_not_null",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 240,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "billing_monthly",
+    "rule": "org_id_exists",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 240,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "billing_monthly",
+    "rule": "month_parseable",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 240,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "billing_monthly",
+    "rule": "subtotal_non_negative",
+    "action": "quarantine",
+    "description": "subtotal present and >= 0",
+    "failed": 0,
+    "checked": 240,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "billing_monthly",
+    "rule": "fx_available",
+    "action": "quarantine",
+    "description": "FX rate from invoice or currency/month average",
+    "failed": 0,
+    "checked": 240,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "billing_monthly",
+    "rule": "taxes_present",
+    "action": "flag",
+    "description": "taxes missing in source, imputed as 0",
+    "failed": 0,
+    "checked": 240,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "billing_monthly",
+    "rule": "subtotal_sign_ok",
+    "action": "flag",
+    "description": "negative subtotal with positive taxes: sign corrected",
+    "failed": 13,
+    "checked": 240,
+    "fail_rate": 0.05417
+  },
+  {
+    "table": "billing_monthly",
+    "rule": "usd_rate_is_one",
+    "action": "flag",
+    "description": "USD invoice with exchange_rate_to_usd != 1 in source; forced to 1.0",
+    "failed": 160,
+    "checked": 240,
+    "fail_rate": 0.66667
+  },
+  {
+    "table": "nps_surveys",
+    "rule": "org_id_exists",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 92,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "nps_surveys",
+    "rule": "survey_date_parseable",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 92,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "nps_surveys",
+    "rule": "nps_score_present",
+    "action": "quarantine",
+    "description": "survey without score",
+    "failed": 19,
+    "checked": 92,
+    "fail_rate": 0.20652
+  },
+  {
+    "table": "nps_surveys",
+    "rule": "nps_score_in_range",
+    "action": "quarantine",
+    "description": "nps_score in [-100,100]",
+    "failed": 0,
+    "checked": 92,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "marketing_touches",
+    "rule": "touch_id_not_null",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 1500,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "marketing_touches",
+    "rule": "org_id_exists",
+    "action": "quarantine",
+    "description": "",
+    "failed": 0,
+    "checked": 1500,
+    "fail_rate": 0.0
+  },
+  {
+    "table": "marketing_touches",
+    "rule": "converted_parseable",
+    "action": "flag",
+    "description": "converted is a boolean",
+    "failed": 0,
+    "checked": 1500,
+    "fail_rate": 0.0
+  }
+]

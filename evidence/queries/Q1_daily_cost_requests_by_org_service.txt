@@ -1,0 +1,42 @@
+-- Q1: Costos y requests diarios por organización y servicio en un rango de fechas
+-- backend: cassandra
+-- latency_ms: 1.1
+SELECT usage_date, service, daily_cost_usd, requests, cpu_hours, storage_gb_hours, events FROM cloud_analytics.org_daily_usage_by_service WHERE org_id = 'org_53lc58dr' AND usage_date >= '2025-08-25' AND usage_date <= '2025-08-31';
+
+usage_date | service    | daily_cost_usd | requests | cpu_hours | storage_gb_hours | events
+-----------+------------+----------------+----------+-----------+------------------+-------
+2025-08-31 | analytics  | 47.3679        | 604.0000 | 0.0000    | null             | 6     
+2025-08-31 | compute    | 1.0125         | null     | 1.1799    | 9.8664           | 6     
+2025-08-31 | database   | 1.7011         | null     | 0.0000    | 37.2119          | 3     
+2025-08-31 | genai      | 15.1432        | 112.0000 | 0.0000    | 12.9945          | 3     
+2025-08-31 | storage    | 2.6436         | 125.0000 | null      | 33.5686          | 3     
+2025-08-30 | compute    | 11.3475        | 112.0000 | 5.7028    | 9.2324           | 5     
+2025-08-30 | database   | 19.2887        | 365.0000 | 0.0000    | 17.9903          | 6     
+2025-08-30 | genai      | 33.0729        | 243.0000 | null      | 9.1316           | 3     
+2025-08-30 | networking | 2.4570         | 238.0000 | null      | null             | 2     
+2025-08-30 | storage    | 2.6326         | 114.0000 | 2.7532    | 7.9395           | 3     
+2025-08-29 | analytics  | 17.2923        | 234.0000 | 2.5587    | null             | 3     
+2025-08-29 | compute    | 0.4647         | null     | 2.0671    | 4.3844           | 3     
+2025-08-29 | database   | 10.3658        | 201.0000 | 3.0087    | null             | 3     
+2025-08-29 | networking | 1.2445         | 109.0000 | 3.5249    | 7.6373           | 3     
+2025-08-28 | analytics  | 14.5366        | 223.0000 | 1.0715    | null             | 3     
+2025-08-28 | compute    | 28.7444        | 370.0000 | 1.3604    | null             | 5     
+2025-08-28 | database   | 22.0334        | 374.0000 | 2.3128    | 12.1014          | 5     
+2025-08-28 | genai      | 14.9901        | 120.0000 | 1.6786    | null             | 3     
+2025-08-28 | networking | 2.4788         | 240.0000 | null      | 15.4104          | 3     
+2025-08-28 | storage    | 4.9234         | 238.0000 | 0.5733    | null             | 3     
+2025-08-27 | analytics  | 0.0367         | null     | 0.4916    | null             | 1     
+2025-08-27 | compute    | 33.5212        | 393.0000 | 2.5227    | 14.2233          | 5     
+2025-08-27 | database   | 10.6345        | 238.0000 | null      | 3.0021           | 3     
+2025-08-27 | genai      | 43.6883        | 349.0000 | null      | null             | 3     
+2025-08-27 | storage    | 0.2769         | null     | 0.9250    | 14.9547          | 3     
+2025-08-26 | analytics  | 30.2047        | 335.0000 | 1.8012    | 42.1578          | 6     
+2025-08-26 | compute    | 18.5113        | 225.0000 | 1.1709    | null             | 3     
+2025-08-26 | database   | 24.9761        | 355.0000 | 2.4360    | 16.9477          | 6     
+2025-08-26 | genai      | 1.8175         | null     | 2.4774    | 12.4530          | 3     
+2025-08-26 | networking | 1.1920         | 122.0000 | 2.6959    | null             | 3     
+2025-08-26 | storage    | 0.1823         | null     | 2.4693    | 5.7455           | 2     
+2025-08-25 | analytics  | 15.7377        | 234.0000 | 5.6076    | 12.3903          | 5     
+2025-08-25 | database   | 6.2304         | 107.0000 | 0.5589    | 6.6042           | 3     
+2025-08-25 | networking | 2.5736         | 248.0000 | 0.0000    | null             | 3     
+(34 rows)
