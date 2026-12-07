@@ -25,3 +25,8 @@ derby.log
 
 # Course material and local copies (E1 is kept in docs/entregas/)
 /*.pdf
+
+# Presentation and video material, kept local only
+docs/presentacion/
+docs/video_guion.*
+*Slidesgo*.pptx

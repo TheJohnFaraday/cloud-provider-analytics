@@ -18,8 +18,6 @@ Proyecto integrador de Big Data (ITBA, 2C 2026). Es un pipeline **Lambda** sobre
 | [`docs/analitica_ml.md`](docs/analitica_ml.md) | Detector de anomalías: método, evaluación y limitaciones |
 | [`docs/plan_de_correcciones.md`](docs/plan_de_correcciones.md) | Correcciones incorporadas sobre la entrega 1 |
 | [`docs/backlog.md`](docs/backlog.md) | Backlog priorizado (obligatorio / deseable / fuera de alcance) |
-| [`docs/presentacion/presentacion_ejecutiva.md`](docs/presentacion/presentacion_ejecutiva.md) | Presentación ejecutiva (Marp) |
-| [`docs/video_guion.md`](docs/video_guion.md) · [`docs/defensa.md`](docs/defensa.md) | Guion del video, demo, plan B y preguntas esperables |
 | [`evidence/`](evidence/) | Evidencias regenerables de la última corrida limpia |
 
 ## Quickstart
@@ -159,7 +157,7 @@ cql/                 schema.cql y queries.cql (generado por el paso queries)
 tests/               pruebas de transformaciones, calidad, SCD, anomalías, marts, config y Landing
 notebooks/           exploración de Landing y quickstart de AstraDB en Colab
 infra/               Dockerfile y docker-compose.yml
-docs/                arquitectura, diccionario, serving, gobierno, ML, presentación, video y defensa
+docs/                arquitectura, diccionario, serving, gobierno y ML
 evidence/            salidas de la última corrida limpia
 ```
 

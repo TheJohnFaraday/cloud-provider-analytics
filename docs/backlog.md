@@ -19,7 +19,6 @@ La consigna (§6.2 y §6.6) pide clasificar en **obligatorio**, **deseable** y *
 | Gobierno: calidad, metadatos, linaje, seguridad y observabilidad | Hecho | `docs/gobierno.md` |
 | Configuración externa, manejo de errores, pruebas, limpieza/reinicio | Hecho | `config/`, `tests/`, `make clean` / `make reset` |
 | README Quickstart validado desde un entorno limpio | Hecho (Docker) | `README.md` |
-| Presentación ejecutiva y guion del video | Hecho (material); **grabar el video y ensayar la defensa queda a cargo del alumno** | `docs/presentacion/`, `docs/video_guion.md`, `docs/defensa.md` |
 
 ## Deseable (post-MVP, ordenado por valor/esfuerzo)
 
